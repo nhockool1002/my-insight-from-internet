@@ -1,14 +1,224 @@
 {
-  "lastUpdated": "2026-11-26T10:19:28.999Z",
-  "count": 1609,
+  "lastUpdated": "2026-11-30T01:33:08.802Z",
+  "count": 1621,
   "entries": [
+    {
+      "id": 4121010,
+      "workDate": 1795824000000,
+      "createDate": 1795919852000,
+      "timeInMinutes": 73,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27432,
+      "projectId": 1858,
+      "projectName": "Patreon",
+      "productId": 30665,
+      "productName": "Patreon (iOS)",
+      "companyId": 13323,
+      "companyName": "Patreon",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 567025,
+      "testCycleName": "Patreon (iOS) - Reduced Transparency Regression & Exploratory 11/24/2026",
+      "paymentInvoiceId": 1216877,
+      "paymentInvoiceStatus": "Approved",
+      "description": "Testcase Triage"
+    },
+    {
+      "id": 4121009,
+      "workDate": 1795824000000,
+      "createDate": 1795919852000,
+      "timeInMinutes": 62,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27432,
+      "projectId": 1858,
+      "projectName": "Patreon",
+      "productId": 30665,
+      "productName": "Patreon (iOS)",
+      "companyId": 13323,
+      "companyName": "Patreon",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566699,
+      "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/20/2026",
+      "paymentInvoiceId": 1216396,
+      "paymentInvoiceStatus": "Approved",
+      "description": "Testcase Triage"
+    },
+    {
+      "id": 4121008,
+      "workDate": 1795824000000,
+      "createDate": 1795919732000,
+      "timeInMinutes": 160,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 25574,
+      "projectId": 148,
+      "projectName": "Expensify",
+      "productId": 26469,
+      "productName": "NewDot - New Expensify",
+      "companyId": 12102,
+      "companyName": "Expensify",
+      "taskCategory": "NewDot - Regression",
+      "testCycleId": 564422,
+      "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
+      "paymentInvoiceId": 1211428,
+      "paymentInvoiceStatus": "Approved",
+      "description": "108138 ND Regression"
+    },
+    {
+      "id": 4121006,
+      "workDate": 1795824000000,
+      "createDate": 1795919610000,
+      "timeInMinutes": 75,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27701,
+      "projectId": 6195,
+      "projectName": "Finserv AI Eval Free Trials",
+      "productId": 37884,
+      "productName": "Finserv AI Eval Trials",
+      "companyId": 6034,
+      "companyName": "uTest Sneak Preview",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566836,
+      "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
+      "paymentInvoiceId": 1216960,
+      "paymentInvoiceStatus": "Approved",
+      "description": "Testcase Triage"
+    },
+    {
+      "id": 4117929,
+      "workDate": 1795737600000,
+      "createDate": 1795797795000,
+      "timeInMinutes": 40,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 26649,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": null,
+      "productName": null,
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Internal Team Communications",
+      "testCycleId": null,
+      "testCycleName": null,
+      "paymentInvoiceId": 1218437,
+      "paymentInvoiceStatus": "Approved",
+      "description": "Meeting, Jeffrey sharing about OTP Testcycle workflows."
+    },
+    {
+      "id": 4117254,
+      "workDate": 1795737600000,
+      "createDate": 1795777574000,
+      "timeInMinutes": 131,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27432,
+      "projectId": 1858,
+      "projectName": "Patreon",
+      "productId": 30665,
+      "productName": "Patreon (iOS)",
+      "companyId": 13323,
+      "companyName": "Patreon",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566699,
+      "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/20/2026",
+      "paymentInvoiceId": 1216396,
+      "paymentInvoiceStatus": "Approved",
+      "description": "21 Testcase triage"
+    },
+    {
+      "id": 4117232,
+      "workDate": 1795737600000,
+      "createDate": 1795776881000,
+      "timeInMinutes": 82,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 565521,
+      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "paymentInvoiceId": 1212849,
+      "paymentInvoiceStatus": "Approved",
+      "description": "12574930 / 12573628 / 12566757 / 12559735"
+    },
+    {
+      "id": 4117228,
+      "workDate": 1795737600000,
+      "createDate": 1795776820000,
+      "timeInMinutes": 92,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27701,
+      "projectId": 6195,
+      "projectName": "Finserv AI Eval Free Trials",
+      "productId": 37884,
+      "productName": "Finserv AI Eval Trials",
+      "companyId": 6034,
+      "companyName": "uTest Sneak Preview",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566836,
+      "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
+      "paymentInvoiceId": 1216960,
+      "paymentInvoiceStatus": "Approved",
+      "description": "IR Testcase retriage"
+    },
+    {
+      "id": 4117220,
+      "workDate": 1795737600000,
+      "createDate": 1795776706000,
+      "timeInMinutes": 79,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27225,
+      "projectId": 5123,
+      "projectName": "Harvey.ai - Functional Testing",
+      "productId": 37556,
+      "productName": "Harvey.ai - Outlook Add-in",
+      "companyId": 13690,
+      "companyName": "Harvey.ai",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566747,
+      "testCycleName": "Harvey AI - Feature (Main) Outlook Add-in Calendar Support - 11/22/26",
+      "paymentInvoiceId": 1216929,
+      "paymentInvoiceStatus": "Approved",
+      "description": "Testcase Triage"
+    },
+    {
+      "id": 4116655,
+      "workDate": 1795737600000,
+      "createDate": 1795750108000,
+      "timeInMinutes": 61,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27574,
+      "projectId": 6018,
+      "projectName": "Author's First",
+      "productId": 37742,
+      "productName": "Author's First - Streaming",
+      "companyId": 13764,
+      "companyName": "Authors First",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566856,
+      "testCycleName": "Authors First - BFVs and Select Testing - November 24, 2026",
+      "paymentInvoiceId": 1216880,
+      "paymentInvoiceStatus": "Approved",
+      "description": "Testcase Triage"
+    },
     {
       "id": 4114685,
       "workDate": 1795651200000,
       "createDate": 1795688309000,
       "timeInMinutes": 72,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26648,
       "projectId": 7,
       "projectName": "Meta - International Testing - Active PI/FN",
@@ -19,8 +229,8 @@
       "taskCategory": "Test Case Triage",
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1214283,
+      "paymentInvoiceStatus": "Approved",
       "description": "12563768 / 12568285 / 12568284"
     },
     {
@@ -28,8 +238,8 @@
       "workDate": 1795651200000,
       "createDate": 1795685354000,
       "timeInMinutes": 37,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 25574,
       "projectId": 148,
       "projectName": "Expensify",
@@ -40,8 +250,8 @@
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
       "testCycleName": null,
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1213315,
+      "paymentInvoiceStatus": "Approved",
       "description": "TC-790577 - Account - Agents Account - Chat - Message Action Menu (tool limitations - right click blocked) https://app.reflect.run/tests/451681/definition"
     },
     {
@@ -49,8 +259,8 @@
       "workDate": 1795651200000,
       "createDate": 1795682739000,
       "timeInMinutes": 35,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 25574,
       "projectId": 148,
       "projectName": "Expensify",
@@ -61,8 +271,8 @@
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
       "testCycleName": null,
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1213315,
+      "paymentInvoiceStatus": "Approved",
       "description": "TC-3322 - Security - Close Account (offline) https://app.reflect.run/tests/451680/definition"
     },
     {
@@ -70,8 +280,8 @@
       "workDate": 1795651200000,
       "createDate": 1795681684000,
       "timeInMinutes": 42,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 25574,
       "projectId": 148,
       "projectName": "Expensify",
@@ -82,8 +292,8 @@
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
       "testCycleName": null,
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1213315,
+      "paymentInvoiceStatus": "Approved",
       "description": "TC-684044 - Account - Agents Account - Copilot - Deleting the agent https://app.reflect.run/tests/451673/definition"
     },
     {
@@ -91,8 +301,8 @@
       "workDate": 1795651200000,
       "createDate": 1795677688000,
       "timeInMinutes": 62,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 25574,
       "projectId": 148,
       "projectName": "Expensify",
@@ -103,8 +313,8 @@
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
       "testCycleName": null,
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1213315,
+      "paymentInvoiceStatus": "Approved",
       "description": "TC-4111   Edit Chats - Contextual filters functionality"
     },
     {
@@ -112,8 +322,8 @@
       "workDate": 1795651200000,
       "createDate": 1795670845000,
       "timeInMinutes": 10,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 25574,
       "projectId": 148,
       "projectName": "Expensify",
@@ -124,8 +334,8 @@
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
       "testCycleName": null,
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1213315,
+      "paymentInvoiceStatus": "Approved",
       "description": "TC-3378 - Tool Limitation: Reflect cannot open browser DevTools/Console to inspect background network API calls (CompleteGuidedSetup)"
     },
     {
@@ -146,8 +356,50 @@
       "testCycleId": 566836,
       "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
       "paymentInvoiceId": 1216960,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Reviewer Testcase Triage"
+    },
+    {
+      "id": 4114730,
+      "workDate": 1795651200000,
+      "createDate": 1795690838000,
+      "timeInMinutes": 47,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27701,
+      "projectId": 6195,
+      "projectName": "Finserv AI Eval Free Trials",
+      "productId": 37884,
+      "productName": "Finserv AI Eval Trials",
+      "companyId": 6034,
+      "companyName": "uTest Sneak Preview",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566836,
+      "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
+      "paymentInvoiceId": 1216960,
+      "paymentInvoiceStatus": "Approved",
+      "description": "12566093"
+    },
+    {
+      "id": 4114725,
+      "workDate": 1795651200000,
+      "createDate": 1795690435000,
+      "timeInMinutes": 174,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27701,
+      "projectId": 6195,
+      "projectName": "Finserv AI Eval Free Trials",
+      "productId": 37884,
+      "productName": "Finserv AI Eval Trials",
+      "companyId": 6034,
+      "companyName": "uTest Sneak Preview",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 566836,
+      "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
+      "paymentInvoiceId": 1216960,
+      "paymentInvoiceStatus": "Approved",
+      "description": "12566103 / 12566004 / 12566001 / 12566000 / 12565997"
     },
     {
       "id": 4111698,
@@ -167,7 +419,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1216951,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Meeting with Bravin Ruto for Triage flow sharing."
     },
     {
@@ -188,7 +440,7 @@
       "testCycleId": 566836,
       "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
       "paymentInvoiceId": 1216960,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "3 Testcase triage"
     },
     {
@@ -209,7 +461,7 @@
       "testCycleId": 566241,
       "testCycleName": "Patreon (Android) - Teammates Acting as Creator Functional Testing 11/18/2026",
       "paymentInvoiceId": 1213378,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "9 Testcase triage (12545729, 12545728, 12545727, 12545665, 12545664, 12545662, 12545651, 12545650, 12545649)"
     },
     {
@@ -230,7 +482,7 @@
       "testCycleId": 566430,
       "testCycleName": " Harvey AI - Feature (Main) - Contract Review - Web to Word  - 11/19/26",
       "paymentInvoiceId": 1217423,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "16 Testcase triage"
     },
     {
@@ -251,7 +503,7 @@
       "testCycleId": 566755,
       "testCycleName": "Patreon (Web) - Live Practice Mode - 11/22/2026",
       "paymentInvoiceId": 1216393,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "All issue triage with reproduce."
     },
     {
@@ -272,7 +524,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1214283,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12571223 / 12568285 / 12560639"
     },
     {
@@ -293,7 +545,7 @@
       "testCycleId": 566836,
       "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
       "paymentInvoiceId": 1216960,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft testcycle reviewing, checking document attached in each testcase"
     },
     {
@@ -314,7 +566,7 @@
       "testCycleId": 566747,
       "testCycleName": "Harvey AI - Feature (Main) Outlook Add-in Calendar Support - 11/22/26",
       "paymentInvoiceId": 1216929,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "2 New issue triage with reproduce"
     },
     {
@@ -335,7 +587,7 @@
       "testCycleId": 565709,
       "testCycleName": "Harvey AI - Feature (Main) - Multiturn - Web - 11/13/2026",
       "paymentInvoiceId": 1214248,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "21 Testcase triaging"
     },
     {
@@ -356,7 +608,7 @@
       "testCycleId": 566755,
       "testCycleName": "Patreon (Web) - Live Practice Mode - 11/22/2026",
       "paymentInvoiceId": 1216393,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "8 Bug discussion with TTL in slack thread and triage."
     },
     {
@@ -377,7 +629,7 @@
       "testCycleId": 567025,
       "testCycleName": "Patreon (iOS) - Reduced Transparency Regression & Exploratory 11/24/2026",
       "paymentInvoiceId": 1216877,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft testcycle Patreon - Patreon (iOS) - Reduced Transparency Regression & Exploratory 11/24/2026 567025 reviewing - disucssion with TE's - reviewing document to clear scope."
     },
     {
@@ -398,7 +650,7 @@
       "testCycleId": 566856,
       "testCycleName": "Authors First - BFVs and Select Testing - November 24, 2026",
       "paymentInvoiceId": 1216880,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft cycle reviewing, checking testcase for BFV"
     },
     {
@@ -419,7 +671,7 @@
       "testCycleId": 566701,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 11/20/2026",
       "paymentInvoiceId": 1216391,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "24 Testcase triage with discussion"
     },
     {
@@ -440,7 +692,7 @@
       "testCycleId": 566699,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/20/2026",
       "paymentInvoiceId": 1216396,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "24 Testcase triage in cross 2 regression testcycles"
     },
     {
@@ -461,7 +713,7 @@
       "testCycleId": 565520,
       "testCycleName": "Muse - In-Market Testing for UAE - T297672217",
       "paymentInvoiceId": 1216956,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Moved tester information to Allowlisting"
     },
     {
@@ -482,7 +734,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for CH - T297671749",
       "paymentInvoiceId": 1212849,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12542276 / 12542314 / 12549966"
     },
     {
@@ -503,7 +755,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1211428,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 107634 - Regression tasks"
     },
     {
@@ -524,7 +776,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase 12559227 triage."
     },
     {
@@ -545,7 +797,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "2 New testcase triage, 2 testcase re-triage, with tester support."
     },
     {
@@ -566,7 +818,7 @@
       "testCycleId": 566755,
       "testCycleName": "Patreon (Web) - Live Practice Mode - 11/22/2026",
       "paymentInvoiceId": 1216393,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcycle Reviewing / Testcase / Enviroment / Slots"
     },
     {
@@ -587,7 +839,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Reminder and support tester."
     },
     {
@@ -608,7 +860,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1214246,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Outlook Canlendar reviewing (https://docs.google.com/spreadsheets/d/1HPfZ0SA8DjFHFgzUcZ8JJ0lsQROG2FLgdiZNUJvLL3I/edit?gid=1220318659#gid=1220318659)"
     },
     {
@@ -629,7 +881,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage and support tester execution."
     },
     {
@@ -650,7 +902,7 @@
       "testCycleId": 566701,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 11/20/2026",
       "paymentInvoiceId": 1216391,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "10 issue triage with reproduce and discussion in slack (7321151, 7321137, 7321115, 7321076, 7320636, 7320587, 7320451, 7320428, 7320418, 7320415)"
     },
     {
@@ -671,7 +923,7 @@
       "testCycleId": 566699,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/20/2026",
       "paymentInvoiceId": 1216396,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12 Issue triage with reproduce all and discussion in slack (7321040, 7320977, 7320784, 7320773, 7320759, 7320616, 7320590, 7320565, 7320387, 7320348, 7320328, 7320323)"
     },
     {
@@ -692,7 +944,7 @@
       "testCycleId": 565709,
       "testCycleName": "Harvey AI - Feature (Main) - Multiturn - Web - 11/13/2026",
       "paymentInvoiceId": 1214248,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage"
     },
     {
@@ -713,7 +965,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1211993,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "2 Draft testcycle reviewing"
     },
     {
@@ -734,7 +986,7 @@
       "testCycleId": 566241,
       "testCycleName": "Patreon (Android) - Teammates Acting as Creator Functional Testing 11/18/2026",
       "paymentInvoiceId": 1213378,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "11 Issue triaging with reproduce and discussion with TE / Retriage  3 IR issue."
     },
     {
@@ -755,7 +1007,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1211428,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 107453 - Regression tasks"
     },
     {
@@ -776,7 +1028,7 @@
       "testCycleId": 566241,
       "testCycleName": "Patreon (Android) - Teammates Acting as Creator Functional Testing 11/18/2026",
       "paymentInvoiceId": 1213378,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "13 Issue triage"
     },
     {
@@ -797,7 +1049,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for CH - T297671749",
       "paymentInvoiceId": 1212849,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12550297 / 12549966"
     },
     {
@@ -818,7 +1070,7 @@
       "testCycleId": 566112,
       "testCycleName": "Authors First - Production Testing - November 16-17, 2026",
       "paymentInvoiceId": 1213384,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase retriage"
     },
     {
@@ -839,7 +1091,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1213315,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Reflect ID: 380305, 436541, 438527, 431687, 409615, 411224, 430123"
     },
     {
@@ -860,7 +1112,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1214283,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage 12536347"
     },
     {
@@ -881,7 +1133,7 @@
       "testCycleId": 565894,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/12/2026",
       "paymentInvoiceId": 1212632,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage 12527362 12527359 12527357 12527353"
     },
     {
@@ -902,7 +1154,7 @@
       "testCycleId": 565130,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/06/2026",
       "paymentInvoiceId": 1214781,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Retriage 12501692, 12500749, 12500380, 12500377, 12500363, 12500358"
     },
     {
@@ -923,7 +1175,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase revisit and remind"
     },
     {
@@ -944,7 +1196,7 @@
       "testCycleId": 566112,
       "testCycleName": "Authors First - Production Testing - November 16-17, 2026",
       "paymentInvoiceId": 1213384,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Issue retriage"
     },
     {
@@ -965,7 +1217,7 @@
       "testCycleId": 565607,
       "testCycleName": "Authors First - iOS, iPadOS, Apple TV Focus - November 11, 2026 ",
       "paymentInvoiceId": 1211559,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Issue retriage"
     },
     {
@@ -986,7 +1238,7 @@
       "testCycleId": 566112,
       "testCycleName": "Authors First - Production Testing - November 16-17, 2026",
       "paymentInvoiceId": 1213384,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage"
     },
     {
@@ -1007,7 +1259,7 @@
       "testCycleId": 565132,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 11/06/2026",
       "paymentInvoiceId": 1214782,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12500333 12500297 12500294"
     },
     {
@@ -1028,7 +1280,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1214283,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12534772 / 12534836 / 12534831"
     },
     {
@@ -1049,7 +1301,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1211428,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 107193 - Regression tasks"
     },
     {
@@ -1070,7 +1322,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1211428,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 107193 - PR tasks"
     },
     {
@@ -1091,7 +1343,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1214246,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Review the video documentary Weekly Sync 2026/11/17 - Web to Word Review / Outlook calendar Function."
     },
     {
@@ -1112,7 +1364,7 @@
       "testCycleId": 565709,
       "testCycleName": "Harvey AI - Feature (Main) - Multiturn - Web - 11/13/2026",
       "paymentInvoiceId": 1214248,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Triage"
     },
     {
@@ -1133,7 +1385,7 @@
       "testCycleId": 566112,
       "testCycleName": "Authors First - Production Testing - November 16-17, 2026",
       "paymentInvoiceId": 1213384,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Triage 16 issues for the Live Production cycle - urgent for the client - 7317081  7317040  7316929  7316907  7316857  7316833  7316815  7316814  7316776  7316771  7316743  7316637  7316516  7316496  7316289  7316278"
     },
     {
@@ -1154,7 +1406,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "5 Testcase Retriage and sent reminder"
     },
     {
@@ -1175,7 +1427,7 @@
       "testCycleId": 566241,
       "testCycleName": "Patreon (Android) - Teammates Acting as Creator Functional Testing 11/18/2026",
       "paymentInvoiceId": 1213378,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft testcycle reviewing / testcase, slot reviewing"
     },
     {
@@ -1196,7 +1448,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1213315,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Reflect ID 376260  379914  432767  373859  380190  409671  376551"
     },
     {
@@ -1217,7 +1469,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1211428,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 107043 - Regression tasks"
     },
     {
@@ -1238,7 +1490,7 @@
       "testCycleId": 565607,
       "testCycleName": "Authors First - iOS, iPadOS, Apple TV Focus - November 11, 2026 ",
       "paymentInvoiceId": 1211559,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Triage"
     },
     {
@@ -1259,7 +1511,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1211993,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Review document Functional Scope - Teammates Acting as Creator"
     },
     {
@@ -1280,7 +1532,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12517925 / 12517921"
     },
     {
@@ -1301,7 +1553,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1212635,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Help Matt writing Testcase https://docs.google.com/spreadsheets/d/1wzFYpEv7jITHjwvcqXO_oqXSKCPfQA3wDFL87c885p4/edit?gid=1998835626#gid=1998835626"
     },
     {
@@ -1322,7 +1574,7 @@
       "testCycleId": 565894,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/12/2026",
       "paymentInvoiceId": 1212632,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "17 Issue Triage"
     },
     {
@@ -1343,7 +1595,7 @@
       "testCycleId": 564087,
       "testCycleName": "Muse - In-Market Testing for MX T295750781",
       "paymentInvoiceId": 1212842,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage #12529086"
     },
     {
@@ -1364,7 +1616,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for CH - T297671749",
       "paymentInvoiceId": 1212849,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Move tester information to Allowlist"
     },
     {
@@ -1385,7 +1637,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase retriage 12517925"
     },
     {
@@ -1406,7 +1658,7 @@
       "testCycleId": 565896,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/13/2026",
       "paymentInvoiceId": 1211557,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "9 Issue Triage"
     },
     {
@@ -1427,7 +1679,7 @@
       "testCycleId": 565607,
       "testCycleName": "Authors First - iOS, iPadOS, Apple TV Focus - November 11, 2026 ",
       "paymentInvoiceId": 1211559,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage"
     },
     {
@@ -1448,7 +1700,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "4 Testcase triage & checking response feedback Testcase"
     },
     {
@@ -1469,7 +1721,7 @@
       "testCycleId": 565607,
       "testCycleName": "Authors First - iOS, iPadOS, Apple TV Focus - November 11, 2026 ",
       "paymentInvoiceId": 1211559,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Issue triage with reproduce."
     },
     {
@@ -1490,7 +1742,7 @@
       "testCycleId": null,
       "testCycleName": null,
       "paymentInvoiceId": 1211993,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "3 Draft testcycle reviewing & testcase check."
     },
     {
@@ -1511,7 +1763,7 @@
       "testCycleId": 565506,
       "testCycleName": "FinServ - Citi Bank (AI Digital Assistant) - 11/11/2026",
       "paymentInvoiceId": 1212205,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "4 Testcase Triage"
     },
     {
@@ -1532,7 +1784,7 @@
       "testCycleId": 565607,
       "testCycleName": "Authors First - iOS, iPadOS, Apple TV Focus - November 11, 2026 ",
       "paymentInvoiceId": 1211559,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Monitor testcycle with support tester"
     },
     {
@@ -1553,7 +1805,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1211428,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot Regression Task 106805"
     },
     {
@@ -1574,7 +1826,7 @@
       "testCycleId": 565896,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/13/2026",
       "paymentInvoiceId": 1211557,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "23 Testcase Triaging"
     },
     {
@@ -33705,7 +33957,7 @@
       "testCycleName": "OldDot Expensify - Web - May PR & Regression Cycle - 5/01/2024",
       "paymentInvoiceId": 628932,
       "paymentInvoiceStatus": "Approved",
-      "description": "ONBOARDING / TRAINING - OD - Policy General - Multiple Reports to CSV"
+      "description": "ONBOARDING / TRAINING - Policy General - Multiple Reports to CSV"
     },
     {
       "id": 2007409,
