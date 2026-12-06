@@ -262,6 +262,8 @@
   table.detail-table td.link-cell a { color: var(--series-1); text-decoration: none; font-weight: 500; white-space: nowrap; }
   table.detail-table td.link-cell a:hover { text-decoration: underline; }
   table.detail-table thead th { position: sticky; top: 0; background: var(--surface-1); }
+  table.detail-table tr.total-row td { background: color-mix(in srgb, var(--series-5) 20%, var(--surface-1)) !important; font-weight: 700; border-top: 2px solid var(--series-5); }
+  table.detail-table tr.total-row:hover td { background: color-mix(in srgb, var(--series-5) 20%, var(--surface-1)) !important; }
 
   .table-scroll {
     max-height: 480px; overflow-y: auto; overflow-x: auto;
@@ -806,6 +808,20 @@ function initApplause(data, rates) {
       tr.append(tdName, tdCount, tdHours, tdRate, tdEarn);
       tbody.appendChild(tr);
     });
+
+    if (list.length) {
+      const totalCount = list.reduce((s, p) => s + p.count, 0);
+      const totalHours = list.reduce((s, p) => s + p.hours, 0);
+      const totalEarning = list.reduce((s, p) => s + p.earning, 0);
+      const trTotal = document.createElement('tr'); trTotal.className = 'total-row';
+      const tdName = document.createElement('td'); tdName.textContent = 'Tổng cộng';
+      const tdCount = document.createElement('td'); tdCount.className = 'num'; tdCount.textContent = fmtInt(totalCount);
+      const tdHours = document.createElement('td'); tdHours.className = 'num'; tdHours.textContent = fmtHours(totalHours);
+      const tdRate = document.createElement('td'); tdRate.className = 'num'; tdRate.textContent = '—';
+      const tdEarn = document.createElement('td'); tdEarn.className = 'num'; tdEarn.textContent = '$' + fmtMoney(totalEarning);
+      trTotal.append(tdName, tdCount, tdHours, tdRate, tdEarn);
+      tbody.appendChild(trTotal);
+    }
   }
 
   // ---- calendar heatmap (full history, not filtered) ----
