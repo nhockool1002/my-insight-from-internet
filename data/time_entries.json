@@ -1,7 +1,172 @@
 {
-  "lastUpdated": "2026-12-06T17:22:35.745Z",
-  "count": 1663,
+  "lastUpdated": "2026-12-08T06:08:46.991Z",
+  "count": 1679,
   "entries": [
+    {
+      "id": 4139478,
+      "workDate": 1796601600000,
+      "createDate": 1796709439000,
+      "timeInMinutes": 142,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 27432,
+      "projectId": 1858,
+      "projectName": "Patreon",
+      "productId": 30631,
+      "productName": "Patreon (Web)",
+      "companyId": 13323,
+      "companyName": "Patreon",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 567404,
+      "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
+      "paymentInvoiceId": null,
+      "description": "Testcase Triage"
+    },
+    {
+      "id": 4139473,
+      "workDate": 1796601600000,
+      "createDate": 1796709328000,
+      "timeInMinutes": 193,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 27225,
+      "projectId": 5123,
+      "projectName": "Harvey.ai - Functional Testing",
+      "productId": 36890,
+      "productName": "Harvey.ai - Web and Word Add-in",
+      "companyId": 13690,
+      "companyName": "Harvey.ai",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 567997,
+      "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
+      "paymentInvoiceId": null,
+      "description": "Testcase Triage"
+    },
+    {
+      "id": 4139472,
+      "workDate": 1796601600000,
+      "createDate": 1796709204000,
+      "timeInMinutes": 121,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 565455,
+      "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
+      "paymentInvoiceId": null,
+      "description": "12615190 / 12603465 / 12615093 / 12599864 / 12603481"
+    },
+    {
+      "id": 4137367,
+      "workDate": 1796601600000,
+      "createDate": 1796636288000,
+      "timeInMinutes": 77,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 565521,
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
+      "paymentInvoiceId": 1221920,
+      "paymentInvoiceStatus": "Pending",
+      "description": "12592578/12585110/12566757"
+    },
+    {
+      "id": 4137158,
+      "workDate": 1796515200000,
+      "createDate": 1796620566000,
+      "timeInMinutes": 135,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27225,
+      "projectId": 5123,
+      "projectName": "Harvey.ai - Functional Testing",
+      "productId": 36890,
+      "productName": "Harvey.ai - Web and Word Add-in",
+      "companyId": 13690,
+      "companyName": "Harvey.ai",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 567997,
+      "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
+      "paymentInvoiceId": 1224782,
+      "paymentInvoiceStatus": "Pending",
+      "description": "18 Testcase Triage"
+    },
+    {
+      "id": 4137105,
+      "workDate": 1796515200000,
+      "createDate": 1796617591000,
+      "timeInMinutes": 198,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27432,
+      "projectId": 1858,
+      "projectName": "Patreon",
+      "productId": 30664,
+      "productName": "Patreon (Android)",
+      "companyId": 13323,
+      "companyName": "Patreon",
+      "taskCategory": "Bug/Issue Triage",
+      "testCycleId": 568223,
+      "testCycleName": "Patreon (Android) - Regression & Exploratory 12/04/2026",
+      "paymentInvoiceId": 1224811,
+      "paymentInvoiceStatus": "Pending",
+      "description": "triaged issue for Android with reproduce all and reproduce all platform for Post Editor."
+    },
+    {
+      "id": 4137000,
+      "workDate": 1796515200000,
+      "createDate": 1796610816000,
+      "timeInMinutes": 47,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 27225,
+      "projectId": 5123,
+      "projectName": "Harvey.ai - Functional Testing",
+      "productId": 36890,
+      "productName": "Harvey.ai - Web and Word Add-in",
+      "companyId": 13690,
+      "companyName": "Harvey.ai",
+      "taskCategory": "Bug/Issue Triage",
+      "testCycleId": 567997,
+      "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
+      "paymentInvoiceId": 1224782,
+      "paymentInvoiceStatus": "Pending",
+      "description": "4 Issue Triage"
+    },
+    {
+      "id": 4136970,
+      "workDate": 1796515200000,
+      "createDate": 1796608727000,
+      "timeInMinutes": 181,
+      "statusId": 3,
+      "status": "Invoiced",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 565503,
+      "testCycleName": "Muse - In-Market Testing for ES (Spain) - T297669463",
+      "paymentInvoiceId": 1222958,
+      "paymentInvoiceStatus": "Pending",
+      "description": "12613059 / 12611127 / 12602299 / 12602289 / 12602290 / 12602280 / 12596535 / 12601711 Testcase triage with monitor support"
+    },
     {
       "id": 4132875,
       "workDate": 1796428800000,
@@ -28,8 +193,8 @@
       "workDate": 1796428800000,
       "createDate": 1796577723000,
       "timeInMinutes": 132,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 27432,
       "projectId": 1858,
       "projectName": "Patreon",
@@ -40,8 +205,8 @@
       "taskCategory": "Test Case Triage",
       "testCycleId": 567404,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1224810,
+      "paymentInvoiceStatus": "Pending",
       "description": "16 Testcase Triage"
     },
     {
@@ -49,8 +214,8 @@
       "workDate": 1796428800000,
       "createDate": 1796577612000,
       "timeInMinutes": 77,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 27574,
       "projectId": 6018,
       "projectName": "Author's First",
@@ -61,8 +226,8 @@
       "taskCategory": "Test Case Triage",
       "testCycleId": 567729,
       "testCycleName": "Authors First - BFVs and Select Testing - December 1, 2026",
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1224076,
+      "paymentInvoiceStatus": "Pending",
       "description": "Testcase triage"
     },
     {
@@ -70,8 +235,8 @@
       "workDate": 1796428800000,
       "createDate": 1796577505000,
       "timeInMinutes": 71,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 27432,
       "projectId": 1858,
       "projectName": "Patreon",
@@ -81,9 +246,8 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "paymentInvoiceId": 1224813,
+      "paymentInvoiceStatus": "Pending",
       "description": "2 Draft cycles reviewing with testcase checking/Slot checking"
     },
     {
@@ -91,8 +255,8 @@
       "workDate": 1796428800000,
       "createDate": 1796577430000,
       "timeInMinutes": 106,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26648,
       "projectId": 7,
       "projectName": "Meta - International Testing - Active PI/FN",
@@ -102,9 +266,9 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
-      "paymentInvoiceId": null,
-      "paymentInvoiceStatus": null,
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
+      "paymentInvoiceId": 1221920,
+      "paymentInvoiceStatus": "Pending",
       "description": "Monitoring with 4 testcase triage"
     },
     {
@@ -186,7 +350,7 @@
       "companyName": "Global Research",
       "taskCategory": "Active Cycle Management",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
       "paymentInvoiceStatus": "Pending",
       "description": "Monitoring with chat support and testcase triage"
@@ -207,7 +371,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1222215,
       "paymentInvoiceStatus": "Pending",
       "description": "Testcase Contract Repositories Reviewing (https://docs.google.com/spreadsheets/d/1HPfZ0SA8DjFHFgzUcZ8JJ0lsQROG2FLgdiZNUJvLL3I/edit?gid=772597147#gid=772597147)"
@@ -291,7 +454,6 @@
       "companyName": "Authors First",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1222415,
       "paymentInvoiceStatus": "Pending",
       "description": "Draft testcycle reviewing"
@@ -312,7 +474,6 @@
       "companyName": "uTest Sneak Preview",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1222413,
       "paymentInvoiceStatus": "Pending",
       "description": "Testing Services Team feedback survey,"
@@ -333,7 +494,7 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
       "paymentInvoiceStatus": "Pending",
       "description": "12566707"
@@ -438,7 +599,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1222215,
       "paymentInvoiceStatus": "Pending",
       "description": "Watch the Weekly FN Sync video and the CI Tab tutorial video, then perform some test moves."
@@ -480,7 +640,6 @@
       "companyName": "Expensify",
       "taskCategory": "Maintenance",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1222129,
       "paymentInvoiceStatus": "Pending",
       "description": "Reflect Maintance TC ~ Almost mailosaur supsended account."
@@ -501,7 +660,7 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
       "paymentInvoiceStatus": "Pending",
       "description": "12566757 / 12550297 / 12549966 / 12542314"
@@ -543,7 +702,7 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
       "paymentInvoiceStatus": "Pending",
       "description": "12576835"
@@ -732,7 +891,7 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1219728,
       "paymentInvoiceStatus": "Pending",
       "description": "12565419 / 12566778 / 12566757 / 12569768"
@@ -858,7 +1017,6 @@
       "companyName": "Expensify",
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1219929,
       "paymentInvoiceStatus": "Pending",
       "description": "TC-3590 (22min), TC-3594 (21min), TC-3587 (24min), TC-3239 (22min), TC-3238 (31min), TC-3240 (33min)"
@@ -984,7 +1142,6 @@
       "companyName": "Global Research",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1218437,
       "paymentInvoiceStatus": "Approved",
       "description": "Meeting, Jeffrey sharing about OTP Testcycle workflows."
@@ -1026,7 +1183,7 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1212849,
       "paymentInvoiceStatus": "Approved",
       "description": "12574930 / 12573628 / 12566757 / 12559735"
@@ -1131,7 +1288,6 @@
       "companyName": "Expensify",
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1213315,
       "paymentInvoiceStatus": "Approved",
       "description": "TC-790577 - Account - Agents Account - Chat - Message Action Menu (tool limitations - right click blocked) https://app.reflect.run/tests/451681/definition"
@@ -1152,7 +1308,6 @@
       "companyName": "Expensify",
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1213315,
       "paymentInvoiceStatus": "Approved",
       "description": "TC-3322 - Security - Close Account (offline) https://app.reflect.run/tests/451680/definition"
@@ -1173,7 +1328,6 @@
       "companyName": "Expensify",
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1213315,
       "paymentInvoiceStatus": "Approved",
       "description": "TC-684044 - Account - Agents Account - Copilot - Deleting the agent https://app.reflect.run/tests/451673/definition"
@@ -1194,7 +1348,6 @@
       "companyName": "Expensify",
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1213315,
       "paymentInvoiceStatus": "Approved",
       "description": "TC-4111   Edit Chats - Contextual filters functionality"
@@ -1215,7 +1368,6 @@
       "companyName": "Expensify",
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1213315,
       "paymentInvoiceStatus": "Approved",
       "description": "TC-3378 - Tool Limitation: Reflect cannot open browser DevTools/Console to inspect background network API calls (CompleteGuidedSetup)"
@@ -1299,7 +1451,6 @@
       "companyName": "Global Research",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1216951,
       "paymentInvoiceStatus": "Approved",
       "description": "Meeting with Bravin Ruto for Triage flow sharing."
@@ -1614,7 +1765,7 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1212849,
       "paymentInvoiceStatus": "Approved",
       "description": "12542276 / 12542314 / 12549966"
@@ -1740,7 +1891,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1214246,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcase Outlook Canlendar reviewing (https://docs.google.com/spreadsheets/d/1HPfZ0SA8DjFHFgzUcZ8JJ0lsQROG2FLgdiZNUJvLL3I/edit?gid=1220318659#gid=1220318659)"
@@ -1845,7 +1995,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1211993,
       "paymentInvoiceStatus": "Approved",
       "description": "2 Draft testcycle reviewing"
@@ -1929,7 +2078,7 @@
       "companyName": "Global Research",
       "taskCategory": "Test Case Triage",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1212849,
       "paymentInvoiceStatus": "Approved",
       "description": "12550297 / 12549966"
@@ -1971,7 +2120,6 @@
       "companyName": "Expensify",
       "taskCategory": "Maintenance",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1213315,
       "paymentInvoiceStatus": "Approved",
       "description": "Reflect ID: 380305, 436541, 438527, 431687, 409615, 411224, 430123"
@@ -2223,7 +2371,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1214246,
       "paymentInvoiceStatus": "Approved",
       "description": "Review the video documentary Weekly Sync 2026/11/17 - Web to Word Review / Outlook calendar Function."
@@ -2328,7 +2475,6 @@
       "companyName": "Expensify",
       "taskCategory": "Maintenance",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1213315,
       "paymentInvoiceStatus": "Approved",
       "description": "Reflect ID 376260  379914  432767  373859  380190  409671  376551"
@@ -2391,7 +2537,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1211993,
       "paymentInvoiceStatus": "Approved",
       "description": "Review document Functional Scope - Teammates Acting as Creator"
@@ -2433,7 +2578,6 @@
       "companyName": "Authors First",
       "taskCategory": "Test Case Writing",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1212635,
       "paymentInvoiceStatus": "Approved",
       "description": "Help Matt writing Testcase https://docs.google.com/spreadsheets/d/1wzFYpEv7jITHjwvcqXO_oqXSKCPfQA3wDFL87c885p4/edit?gid=1998835626#gid=1998835626"
@@ -2496,7 +2640,7 @@
       "companyName": "Global Research",
       "taskCategory": "Active Cycle Management",
       "testCycleId": 565521,
-      "testCycleName": "Muse - In-Market Testing for CH - T297671749",
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1212849,
       "paymentInvoiceStatus": "Approved",
       "description": "Move tester information to Allowlist"
@@ -2622,7 +2766,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1211993,
       "paymentInvoiceStatus": "Approved",
       "description": "3 Draft testcycle reviewing & testcase check."
@@ -2727,7 +2870,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1206136,
       "paymentInvoiceStatus": "Approved",
       "description": "Review the Weekly Sync video, examine the new Multiturn test cases—comparing them against the Multiturn Dogfooding documentation—and clarify any conflicting test cases. (Slack Discussion https://applause-ts.slack.com/archives/C0B3PS0AW9Y/p1794510900746829)"
@@ -2748,7 +2890,6 @@
       "companyName": "Global Research",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1209384,
       "paymentInvoiceStatus": "Approved",
       "description": "Join Onboarding with Jose."
@@ -2874,7 +3015,6 @@
       "companyName": "Internal - AI Automation",
       "taskCategory": "Test Case Maintenance (Reflect)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1205478,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcase maintance - Reflect ID 430415  / 427849 / 408138 / 409380 / 427947"
@@ -2895,7 +3035,6 @@
       "companyName": "Internal - AI Automation",
       "taskCategory": "Test Case Maintenance (Reflect)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1205478,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcase Maintance - Reflect ID 428441 375088 431144 428802 428460 437040"
@@ -3021,7 +3160,6 @@
       "companyName": "Global Research",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1208778,
       "paymentInvoiceStatus": "Approved",
       "description": "Meeting with Collin Ruto – introduction to the Allowlist and Source Sheet."
@@ -3693,7 +3831,6 @@
       "companyName": "Internal - AI Automation",
       "taskCategory": "Test Case Maintenance (Reflect)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1205478,
       "paymentInvoiceStatus": "Approved",
       "description": "Reflect ID 439196, 438528, 438527, 409272, 440239, 405230, 409196"
@@ -3756,7 +3893,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1206136,
       "paymentInvoiceStatus": "Approved",
       "description": "34 Testcase CRA-Web reviewing / reviewing demo video / document relate"
@@ -3987,7 +4123,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1205360,
       "paymentInvoiceStatus": "Approved",
       "description": "Create/Setup  4 accounts—Fan A, Fan B, Creator Unpublished, and Creator Published—for the Fan Profile GA Testing cycle (564723 - 564722) / Prepare for the testing process and the classification phase."
@@ -4050,7 +4185,6 @@
       "companyName": "Internal - AI Automation",
       "taskCategory": "Test Case Maintenance (Reflect)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1205478,
       "paymentInvoiceStatus": "Approved",
       "description": "Handling 5 test cases (TC-3212, TC-3230, TC-3792, TC-3203, TC-3789) – switched to Mailosaur and adjusted the parameters to ensure the test cases run successfully."
@@ -4218,7 +4352,6 @@
       "companyName": "Internal - AI Automation",
       "taskCategory": "Training Sessions (SmartBear)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1204744,
       "paymentInvoiceStatus": "Approved",
       "description": "Create and run a set of test cases, including segments. Incorporate these segments into the test cases for execution / Complete the 2 training sessions by watching the videos."
@@ -4449,7 +4582,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1203724,
       "paymentInvoiceStatus": "Approved",
       "description": "3 Draft Regression Testcycle & Testcase & Build verifying"
@@ -4575,7 +4707,6 @@
       "companyName": "Internal - AI Automation",
       "taskCategory": "Training Sessions (SmartBear)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1201953,
       "paymentInvoiceStatus": "Approved",
       "description": "Learn about how Reflect works, and create basic segments from scratch."
@@ -4680,7 +4811,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1196346,
       "paymentInvoiceStatus": "Approved",
       "description": "78 Testcase new feature Milti-turn reviewing"
@@ -4764,7 +4894,6 @@
       "companyName": "Expensify",
       "taskCategory": "Other",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1199674,
       "paymentInvoiceStatus": "Approved",
       "description": "Study the Reflect documentation and create some basic segments based on the training materials."
@@ -5247,7 +5376,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1196346,
       "paymentInvoiceStatus": "Approved",
       "description": "36 CRA Testcase Reviewing"
@@ -5415,7 +5543,6 @@
       "companyName": "Authors First",
       "taskCategory": "Tester Communication (Chat, Email, Slack)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1196217,
       "paymentInvoiceStatus": "Approved",
       "description": "TS Monthly Meeting."
@@ -5436,7 +5563,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1196346,
       "paymentInvoiceStatus": "Approved",
       "description": "Review the Contract Review Agent for Word video and learn about the new feature by following the instructions."
@@ -6003,7 +6129,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1192384,
       "paymentInvoiceStatus": "Approved",
       "description": "3 draft regression testcycles reviewing / testcase reviewing / BFV reviewing"
@@ -6045,7 +6170,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1192384,
       "paymentInvoiceStatus": "Approved",
       "description": "Reproduce issue in Wifi/4G in Old build and Latest build - request from TE (https://applause-ts.slack.com/archives/C03UQMB2HGQ/p1792126879893669?thread_ts=1791754716.261729&cid=C03UQMB2HGQ)"
@@ -6150,7 +6274,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1192384,
       "paymentInvoiceStatus": "Approved",
       "description": "Recreate issue on build 126.35.0 (208146) on Wifi / 4G - Due to TE request  https://applause-ts.slack.com/archives/C03UQMB2HGQ/p1792074641401039?thread_ts=1791754716.261729&cid=C03UQMB2HGQ"
@@ -6192,7 +6315,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1190529,
       "paymentInvoiceStatus": "Approved",
       "description": "Lean the new functionality document for the next Harvey CI cycle and run a some basic test on the staging environment."
@@ -6570,7 +6692,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1189251,
       "paymentInvoiceStatus": "Approved",
       "description": "3 draft testcycle reviews.  562117 / 562115 / 562058"
@@ -6717,7 +6838,6 @@
       "companyName": "uTest Sneak Preview",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1187960,
       "paymentInvoiceStatus": "Approved",
       "description": "Learn about the product and install the testing application."
@@ -6843,7 +6963,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1186987,
       "paymentInvoiceStatus": "Approved",
       "description": "Skeelo TS Retro reviewing"
@@ -7179,7 +7298,6 @@
       "companyName": "Patreon",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1185142,
       "paymentInvoiceStatus": "Approved",
       "description": "Read and understand the project process. Familiarize yourself with the application."
@@ -7410,7 +7528,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1182172,
       "paymentInvoiceStatus": "Approved",
       "description": "39 Testcase Cross Surface Threads review with review demo document from customer"
@@ -8985,7 +9102,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1172171,
       "paymentInvoiceStatus": "Approved",
       "description": "Click Up triage issues"
@@ -9069,7 +9185,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1172171,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcase Triage with bug triage (Both Portugal / Spain)"
@@ -9153,7 +9268,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1172171,
       "paymentInvoiceStatus": "Approved",
       "description": "Monitor testcycle with support tester and report to TE"
@@ -9174,7 +9288,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Tester Communication (Chat, Email, Slack)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1169924,
       "paymentInvoiceStatus": "Approved",
       "description": "Monitor and support tester execution testcase"
@@ -9258,7 +9371,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1169924,
       "paymentInvoiceStatus": "Approved",
       "description": "Monitoring 14 Testcycle with report"
@@ -9300,7 +9412,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Tester Communication (Chat, Email, Slack)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1169924,
       "paymentInvoiceStatus": "Approved",
       "description": "Monitoring testcycle with chat support"
@@ -9342,7 +9453,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1169924,
       "paymentInvoiceStatus": "Approved",
       "description": "14 Draft Testcycle verifying"
@@ -9468,7 +9578,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1168676,
       "paymentInvoiceStatus": "Approved",
       "description": "Applause & Harvey.AI - weekly FN sync - 2026/09/08 16:00 EDT - Recording - Review Dogfooding docs."
@@ -9531,7 +9640,6 @@
       "companyName": "Tech9",
       "taskCategory": "Tester Communication (Chat, Email, Slack)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1169335,
       "paymentInvoiceStatus": "Approved",
       "description": "Monitoring test cycle with triage testcase"
@@ -9661,6 +9769,26 @@
       "paymentInvoiceId": 1165700,
       "paymentInvoiceStatus": "Approved",
       "description": "ND 10062 - 09/09"
+    },
+    {
+      "id": 3933713,
+      "workDate": 1788912000000,
+      "createDate": 1789031166000,
+      "timeInMinutes": 123,
+      "statusId": 2,
+      "status": "Discarded",
+      "purchaseOrderId": 27428,
+      "projectId": 5915,
+      "projectName": "Tech9",
+      "productId": 37634,
+      "productName": "Tech9 - Infinite Mind Apps",
+      "companyId": 13757,
+      "companyName": "Tech9",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 558226,
+      "testCycleName": "Tech9 Infinite Minds - Regression Test Cases - iOS & Android - 09/03/2026",
+      "paymentInvoiceId": null,
+      "description": "Monitoring testcycle and traige testcase"
     },
     {
       "id": 3930898,
@@ -10560,7 +10688,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1163116,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcase Sheet Update & Testcase Triage"
@@ -10608,6 +10735,25 @@
       "description": "Bug Triage"
     },
     {
+      "id": 3912479,
+      "workDate": 1788134400000,
+      "createDate": 1788204158000,
+      "timeInMinutes": 98,
+      "statusId": 2,
+      "status": "Discarded",
+      "purchaseOrderId": 27428,
+      "projectId": 5915,
+      "projectName": "Tech9",
+      "productId": null,
+      "productName": null,
+      "companyId": 13757,
+      "companyName": "Tech9",
+      "taskCategory": "Active Cycle Management",
+      "testCycleId": null,
+      "paymentInvoiceId": null,
+      "description": "Testcase Sheet Update & Testcase Triage"
+    },
+    {
       "id": 3910242,
       "workDate": 1788048000000,
       "createDate": 1788107657000,
@@ -10623,7 +10769,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Tester Communication (Chat, Email, Slack)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1161509,
       "paymentInvoiceStatus": "Approved",
       "description": "Support tester with backoffice testcase and account issue"
@@ -10650,6 +10795,26 @@
       "description": "Review testcase Jira integration (https://docs.google.com/spreadsheets/d/1HPfZ0SA8DjFHFgzUcZ8JJ0lsQROG2FLgdiZNUJvLL3I/edit?gid=644578549#gid=644578549)"
     },
     {
+      "id": 3909457,
+      "workDate": 1787961600000,
+      "createDate": 1788056388000,
+      "timeInMinutes": 152,
+      "statusId": 4,
+      "status": "Rejected",
+      "purchaseOrderId": 26957,
+      "projectId": 5442,
+      "projectName": "Harvey.ai - Localization Testing",
+      "productId": null,
+      "productName": null,
+      "companyId": 13690,
+      "companyName": "Harvey.ai",
+      "taskCategory": "Active Cycle Management",
+      "testCycleId": null,
+      "paymentInvoiceId": 1161153,
+      "paymentInvoiceStatus": "Rejected",
+      "description": "Review testcase Jira integration"
+    },
+    {
       "id": 3904896,
       "workDate": 1787788800000,
       "createDate": 1787891420000,
@@ -10665,7 +10830,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Tester Communication (Chat, Email, Slack)",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1154240,
       "paymentInvoiceStatus": "Approved",
       "description": "Support tester to installation"
@@ -10707,7 +10871,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1154240,
       "paymentInvoiceStatus": "Approved",
       "description": "7 Testcycles draft & testcase reviewing (Android)"
@@ -10791,7 +10954,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1154240,
       "paymentInvoiceStatus": "Approved",
       "description": "7 Testcycles draft & testcase reviewing"
@@ -11106,7 +11268,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1154240,
       "paymentInvoiceStatus": "Approved",
       "description": "Checking and update following sheet"
@@ -11337,7 +11498,6 @@
       "companyName": "Come and See Foundation, Inc.",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1155525,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcycle Verifying"
@@ -11652,7 +11812,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1154240,
       "paymentInvoiceStatus": "Approved",
       "description": "Skeelo testcycle support tester"
@@ -11673,7 +11832,6 @@
       "companyName": "Tech9",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1154233,
       "paymentInvoiceStatus": "Approved",
       "description": "Tech9 Infinite Minds - Regression Test Cases - iOS & Android - 08/15/2026"
@@ -11694,7 +11852,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1154240,
       "paymentInvoiceStatus": "Approved",
       "description": "10 Skeelo test cycle verifying and support."
@@ -12114,7 +12271,6 @@
       "companyName": "Neon Commerce",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1152044,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcycle Verifying"
@@ -12135,7 +12291,6 @@
       "companyName": "Tech9",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1150957,
       "paymentInvoiceStatus": "Approved",
       "description": "Setup new build 2.9.0 (1235) & Support tester to install"
@@ -12303,7 +12458,6 @@
       "companyName": "Skeelo",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1150096,
       "paymentInvoiceStatus": "Approved",
       "description": "Understand project requirements and the initial setup."
@@ -12708,6 +12862,26 @@
       "description": "97614 - 08/01 - COMPOSE BOX AND SEND ~ iOS  ATTACHMENTS AND ~ Web  LEFT HAND NAVIGATION ~ Web  API CALLS ~ Web  OLDDOT TRANSITION & ~ Web  PROFILE ~ Web"
     },
     {
+      "id": 3851879,
+      "workDate": 1785542400000,
+      "createDate": 1785819324000,
+      "timeInMinutes": 110,
+      "statusId": 2,
+      "status": "Discarded",
+      "purchaseOrderId": 25574,
+      "projectId": 148,
+      "projectName": "Expensify",
+      "productId": 26469,
+      "productName": "NewDot - New Expensify",
+      "companyId": 12102,
+      "companyName": "Expensify",
+      "taskCategory": "NewDot - Regression",
+      "testCycleId": 550926,
+      "testCycleName": "Expensify NewDot - PR & Regression - 7/2026",
+      "paymentInvoiceId": null,
+      "description": "97375 - 07/30 - API CALLS ~ Web  CONVERSATION VIEWER & HISTORY ~ iPad  OLDDOT TRANSITION & BACKWARD COMPATIBILITY ~ iOS"
+    },
+    {
       "id": 3842949,
       "workDate": 1785369600000,
       "createDate": 1785389632000,
@@ -12849,7 +13023,6 @@
       "companyName": "Tech9",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1139515,
       "paymentInvoiceStatus": "Approved",
       "description": "Support tester requests, including Premium installation."
@@ -12996,7 +13169,6 @@
       "companyName": "Tech9",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1139515,
       "paymentInvoiceStatus": "Approved",
       "description": "Support tester to clear and issue feedback."
@@ -14298,7 +14470,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1136428,
       "paymentInvoiceStatus": "Approved",
       "description": "(Completed) Task: Review testcase for Outlook/Word LN (https://docs.google.com/document/d/1tspYbCZaG3-wpl1E4ZLXn_n8CZoqN3tezAy-pRZ5xoc/edit?tab=t.0 )"
@@ -14466,7 +14637,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1134888,
       "paymentInvoiceStatus": "Approved",
       "description": "Task Create Main Add-in for Word setup tutorials."
@@ -14508,7 +14678,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1134888,
       "paymentInvoiceStatus": "Approved",
       "description": "Task: Check the Word Add-in settings in the Main environment through the Catalog Trust Center."
@@ -14634,7 +14803,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1126378,
       "paymentInvoiceStatus": "Approved",
       "description": "Task Tester Quality, Past Participation classification"
@@ -14697,7 +14865,6 @@
       "companyName": "Neon Commerce",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1130540,
       "paymentInvoiceStatus": "Approved",
       "description": "Read the project requirements."
@@ -14781,7 +14948,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1127446,
       "paymentInvoiceStatus": "Approved",
       "description": "Classify testers for the LN cycle for Dilip"
@@ -14823,7 +14989,6 @@
       "companyName": "Brillian, Inc.",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1129459,
       "paymentInvoiceStatus": "Approved",
       "description": "Support IR testers + Handle tester inquiries."
@@ -14865,7 +15030,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Test Case Writing",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1128411,
       "paymentInvoiceStatus": "Approved",
       "description": "In collaboration with Dilip, we handled test cases for the Word-Addin and Outlook workflow."
@@ -14886,7 +15050,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1127446,
       "paymentInvoiceStatus": "Approved",
       "description": "Task: [Outlook] Checking some case for citiations deep link"
@@ -14928,7 +15091,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1126378,
       "paymentInvoiceStatus": "Approved",
       "description": "Create a Conversation & UX Feedback report for the LN fr-CA cycle."
@@ -14949,7 +15111,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1126378,
       "paymentInvoiceStatus": "Approved",
       "description": "Create a Conversation & UX Feedback report for the LN fr-FR cycle."
@@ -14991,7 +15152,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1127446,
       "paymentInvoiceStatus": "Approved",
       "description": "Review CI's TC - https://applause-ts.slack.com/archives/C0B3PS0AW9Y/p1783041987351169"
@@ -15033,7 +15193,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1126378,
       "paymentInvoiceStatus": "Approved",
       "description": "Create a Conversation & UX Feedback report for the LN es-MX cycle."
@@ -15201,7 +15360,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1124165,
       "paymentInvoiceStatus": "Approved",
       "description": "Implementing Harvey LN Issue Processing - June 2026"
@@ -15264,7 +15422,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1122231,
       "paymentInvoiceStatus": "Approved",
       "description": "Implementing Harvey LN Issue Processing - June 2026"
@@ -15600,7 +15757,6 @@
       "companyName": "Brillian, Inc.",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1119825,
       "paymentInvoiceStatus": "Approved",
       "description": "Read the documentation and understand the entire QA process of the Brilliant project."
@@ -15747,7 +15903,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1118507,
       "paymentInvoiceStatus": "Approved",
       "description": "Report issue target suggestions to discuss with the team."
@@ -15768,7 +15923,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1118507,
       "paymentInvoiceStatus": "Approved",
       "description": "Analysis and recommendations for the Async Playbook Review function."
@@ -17679,7 +17833,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1093167,
       "paymentInvoiceStatus": "Approved",
       "description": "Test Cycles verify #545862, #545860"
@@ -17889,7 +18042,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1086839,
       "paymentInvoiceStatus": "Approved",
       "description": "Testcycle Verify #545570, #545571, #545573"
@@ -18399,6 +18551,26 @@
       "description": "Testcycle 544741 TC Triage 11771802 (PAP), 11771821 (PAP), 11771848 (PAP), 11771849 (PAP), 11771994 (PAP), 11772001 (PAP), 11772102 (PAP), 11772104 (PAP), 11772198 (PAP), 11775580 (PAP)"
     },
     {
+      "id": 3658046,
+      "workDate": 1778112000000,
+      "createDate": 1778132602000,
+      "timeInMinutes": 203,
+      "statusId": 2,
+      "status": "Discarded",
+      "purchaseOrderId": 27226,
+      "projectId": 5123,
+      "projectName": "Harvey.ai - Functional Testing",
+      "productId": 36890,
+      "productName": "Harvey.ai - Web and Word Add-in",
+      "companyId": 13690,
+      "companyName": "Harvey.ai",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 544739,
+      "testCycleName": "Harvey AI - Regression - Harvey for Word - FN Cycle - 05/04/2026",
+      "paymentInvoiceId": null,
+      "description": "Testcycle 544739 TC Triage - Details in Comments"
+    },
+    {
       "id": 3657728,
       "workDate": 1778025600000,
       "createDate": 1778120469000,
@@ -18813,7 +18985,6 @@
       "companyName": "Harvey.ai",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1086839,
       "paymentInvoiceStatus": "Approved",
       "description": "Verify Test Cycles 544741, 544739"
@@ -19422,7 +19593,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "DISPATCH-651 Segment 2 - Char count 28.832"
@@ -19485,7 +19655,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1081597,
       "paymentInvoiceStatus": "Approved",
       "description": "7136738 (Samsung Galaxy A16), 7136768 (Samsung Galaxy A16), 7136781 (Samsung Galaxy A16), 7136783 (Samsung Galaxy A16), 7136791 (Samsung Galaxy A16), 7136800 (Samsung Galaxy A16), 7136806 (Samsung Galaxy A16), 7136829 (Samsung Galaxy A16), 7136835 (Samsung Galaxy A16), 7136857 (Samsung Galaxy A16), 7136894 (Samsung Galaxy A16), 7136899 (Samsung Galaxy A16), 7136927 (Samsung Galaxy A16), 7136941 (Samsung Galaxy A16), 7136952 (Samsung Galaxy A16), 7136985 (Samsung Galaxy A16), 7137014 (Samsung Galaxy S26 Ultr"
@@ -19527,7 +19696,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-811 Segment 1 - Reject at 143 char count."
@@ -19548,7 +19716,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-768 - Segment 2 - Char Count 9554"
@@ -19569,7 +19736,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-768 - Segment 1 - Char Count 20828"
@@ -19590,7 +19756,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-634 - Segment 8 - Char Count 6671"
@@ -19611,7 +19776,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-633 - Segment 2 - Char Count 6517"
@@ -19632,7 +19796,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-633 - Segment 1 - Char Count 7642"
@@ -19653,7 +19816,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-598 [Segment 7]\""
@@ -19674,7 +19836,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-598 [Segment 6]\""
@@ -19695,7 +19856,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-587 [Segment 1]\""
@@ -19716,7 +19876,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-516 [Segment 1]\""
@@ -19737,7 +19896,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-574 [Segment 6]\""
@@ -19758,7 +19916,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-574 [Segment 5]\""
@@ -19779,7 +19936,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-680 [Segment 13]\""
@@ -19800,7 +19956,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-680 [Segment 12]\""
@@ -19821,7 +19976,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-680 [Segment 11]\""
@@ -19842,7 +19996,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-680 [Segment 10]\""
@@ -19884,7 +20037,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-680 [Segment 9]\""
@@ -19947,7 +20099,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-570 [Segment 10]\""
@@ -19968,7 +20119,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-570 [Segment 9]\""
@@ -19989,7 +20139,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-570 [Segment 8]\""
@@ -20010,7 +20159,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-570 [Segment 7]\""
@@ -20031,7 +20179,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-570 [Segment 6]\""
@@ -20052,7 +20199,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1072749,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-570 [Segment 2]\""
@@ -20073,7 +20219,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-554 [Segment 8]\""
@@ -20094,7 +20239,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-554 [Segment 7]\""
@@ -20115,7 +20259,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-554 [Segment 5]\""
@@ -20136,7 +20279,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1071525,
       "paymentInvoiceStatus": "Approved",
       "description": "7126297, 7126398, 7126454, 7126481, 7126495, 7126530, 7127324, 7127344, 7127374, 7127416"
@@ -20178,7 +20320,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-447 [Segment 11]\""
@@ -20199,7 +20340,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-447 [Segment 10]\""
@@ -20220,7 +20360,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-447 [Segment 9]\""
@@ -20241,7 +20380,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-447 [Segment 6][Segment 7][Segment 8]"
@@ -20283,7 +20421,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-447 [Segment 5]"
@@ -20304,7 +20441,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-447 [Segment 4]"
@@ -20325,7 +20461,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-447 [Segment 3]"
@@ -20346,7 +20481,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-447 [Segment 2]"
@@ -20367,7 +20501,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-447 [Segment 1]"
@@ -20430,7 +20563,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "DISPATCH-648 [Segment 4]"
@@ -20451,7 +20583,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "DISPATCH-465 [Segment 1]"
@@ -20514,7 +20645,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-621 [Segment 1]"
@@ -20535,7 +20665,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-512 [Segment 3]"
@@ -20556,7 +20685,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-675 [Segment 2]"
@@ -20577,7 +20705,6 @@
       "companyName": "Global Research",
       "taskCategory": "Internal Team Meetings",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "Training Meeting from Tam - Annoucement for new flow QA -  And training QA Flow"
@@ -20598,7 +20725,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063771,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-159 [Segment 14]\""
@@ -20619,7 +20745,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063789,
       "paymentInvoiceStatus": "Approved",
       "description": "\"Dispatch-159 [Segment 12]\"\t\"Dispatch-159 [Segment 13]\"\t\"Dispatch-159 [Segment 14]\""
@@ -20682,7 +20807,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA Work",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063785,
       "paymentInvoiceStatus": "Approved",
       "description": "Dispatch-345 [Segment 1] [Segment 2]"
@@ -20724,7 +20848,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Training/Reviewing Guidelines",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1063785,
       "paymentInvoiceStatus": "Approved",
       "description": "Read and review all instructions and related project materials."
@@ -20745,7 +20868,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1052868,
       "paymentInvoiceStatus": "Approved",
       "description": "7115747  7114437   7114450   7114460   7114474  7114376   7114295"
@@ -20955,7 +21077,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1052868,
       "paymentInvoiceStatus": "Approved",
       "description": "Preproduce task 7107011  7106850  7106792  7106842  7106845  7106715  7106205  7105808  7105865  7106011"
@@ -21144,7 +21265,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1052868,
       "paymentInvoiceStatus": "Approved",
       "description": "Reproduce 7102047 - 7102701 - 7101875"
@@ -21291,9 +21411,27 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1043042,
       "paymentInvoiceStatus": "Approved",
+      "description": "Reproduce 7089703"
+    },
+    {
+      "id": 3505359,
+      "workDate": 1772323200000,
+      "createDate": 1772502634000,
+      "timeInMinutes": 13,
+      "statusId": 2,
+      "status": "Discarded",
+      "purchaseOrderId": 25574,
+      "projectId": 148,
+      "projectName": "Expensify",
+      "productId": null,
+      "productName": null,
+      "companyId": 12102,
+      "companyName": "Expensify",
+      "taskCategory": "Customer Communication and Support",
+      "testCycleId": null,
+      "paymentInvoiceId": null,
       "description": "Reproduce 7089703"
     },
     {
@@ -21459,7 +21597,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1034819,
       "paymentInvoiceStatus": "Approved",
       "description": "Reproduce 7076472   7076573   7076590   7077319   7077356   7077436   7077488   7077647"
@@ -21648,7 +21785,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1025159,
       "paymentInvoiceStatus": "Approved",
       "description": "Android cycle 29 Jan 7061315   7061324   7061505   7061549   7061583   7061651   7061656   7061669   7061673   7061925   7061933   7062063"
@@ -21963,7 +22099,6 @@
       "companyName": "Global Research",
       "taskCategory": "Other",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1012621,
       "paymentInvoiceStatus": "Approved",
       "description": "Document reviewed."
@@ -22341,7 +22476,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 1000369,
       "paymentInvoiceStatus": "Approved",
       "description": "MONDAY PREPRODUCE  7033070, 7033322, 7033329, 7033339, 7033349, 7033607, 7033716, 7033953, 7034343"
@@ -22404,7 +22538,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 996436,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION   Jourdan Patrick Norman 204 14 Step Jourdan Patrick Norman 224 13 Step Jourdan Patrick Norman 207 18 Step Jourdan Patrick Norman 227 11 Step Zoe Beutel 31 10 Step Kristina Kim 121 21 Step"
@@ -22467,7 +22600,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 996436,
       "paymentInvoiceStatus": "Approved",
       "description": "Rebecca Kling: 26 steps  Vladimir Yakubovskiy: 21 steps  Vladimir Yakubovskiy: 27 steps  Oleksandr Zheliabin: 40 steps"
@@ -22509,7 +22641,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 996436,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION TASK 16/12/2025 Rebecca Kling 295 9.STEP Rebecca Kling 346 10.STEP Rebecca Kling 374 10.STEP Rebecca Kling 274 19.STEP Rebecca Kling 272 9.STEP Rebecca Kling 45 18.STEP Daisuke Ishiguro 274 21.STEP Dmitriy Khegay 33 12.STEP Vladimir Yakubovskiy 31  21.STEP Jourdan Patrick Norman 285 14.STEP Oleksandr Zheliabin 115 16.STEP"
@@ -22572,7 +22703,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 996436,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION 15/12/2025 Kim Planchard 86 13.STEP Kim Planchard 85 20.STEP Kim Planchard 84 13.STEP Kim Planchard 83 13.STEP Rebecca Kling 305 9.STEP"
@@ -22593,7 +22723,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 996436,
       "paymentInvoiceStatus": "Approved",
       "description": "Dmitriy Khegay 25 34.Step Maria Dudnik 453 22.Step Liliya Yakubovskaya 274 32.Step Liliya Yakubovskaya 340 19.Step Liliya Yakubovskaya 334 51.Step"
@@ -22635,7 +22764,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "12/12 Stanislav Orel 95 19.Step Roosa Esteri Yloenen 635 17.Step"
@@ -22656,7 +22784,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION 12/12/2025 Simone Mercedes Launerts 262 20.Step Roosa Esteri Yloenen 624 24.Step Roosa Esteri Yloenen 220 17.Step Rebecca Kling 245 12.Step Jasmin Juliano 18 15.Step"
@@ -22677,7 +22804,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "SPOTSCHECK 12/12/2025 Roosa Esteri Yloenen 577 Roosa Esteri Yloenen 431 Kenneth Rivas 179"
@@ -22698,7 +22824,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION 11/12/2025 Connor Weiss 151"
@@ -22719,7 +22844,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION 11/12/2025 Jasmine Palacios 109 25.Step Roosa Esteri Yloenen 434 32.Step Liliya Yakubovskaya 297 21.Step Roosa Esteri Yloenen 214 21.Step Maria Dudnik 414 11.Step Jennifer Queen 22.Step"
@@ -22740,7 +22864,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "Re-check SC - Bryan Drimmer 117"
@@ -22761,7 +22884,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION 12/12/2025 Kenneth Rivas 59 33.Step ~ Kadira Crowder 200 34.Step ~ Bryan Drimmer 132 21.Step ~ Kadira Crowder 185 18.Step ~"
@@ -22782,7 +22904,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "SPOTCHECK TASK 11/11/2025 Connor Weiss 31 Quan huynh 20 William Shin 45 Reesa Krosner 62 Andrei Bogomolov 74 Trustice Brickhouse 52 Bryan Drimmer 117"
@@ -22803,7 +22924,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "Annotation Task 09/12/2025 Jeremiah Smith 264 14 Step Jeremiah Smith 267 13 Step Roosa Esteri Yloenen 512 30 Step Oleksandr Zheliabin 35 45 Step Tatiana Tvetcova 397 50 Step"
@@ -22866,7 +22986,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "SPOTS CHECK 08/12/2025 Tatiana Tvetcova 271 Violetta Kim 328 Ivette Garcia 1 Maria Dudnik 363"
@@ -22887,7 +23006,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION 08/12/2025 Tracey Meek-Schuetz 49 ~ Andrei Bogomolov 74 ~ Daisuke Ishiguro 183 ~ Simone Mercedes Launerts 197 ~"
@@ -22929,7 +23047,6 @@
       "companyName": "Monday (Dapulse)",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 992220,
       "paymentInvoiceStatus": "Approved",
       "description": "ISSUE: 7021148 7021068"
@@ -22950,7 +23067,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION TASK 04/12/2025 Kim Planchard 214 ~ Kim Planchard 215 ~ Kim Planchard 216 ~ William Shin 635628 ~ Jasmine Palacios 33310878 ~"
@@ -22971,7 +23087,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE 4/12/2025 Rebecca Kling: 106, 104, 107, 109, 111, 108, 110 Kim Planchard: 229, 225, 228, 230, 226, 227, 231, 220 Roosa Esteri Yloenen: 301, 303, 306, 305, 304"
@@ -22992,7 +23107,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 03/12/2025 Kim Planchard 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 219, 221, 222, 223, 224,  233, 234, 232, 217"
@@ -23034,7 +23148,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION TASK 3/12/2025  Jonathan Wong 77"
@@ -23055,7 +23168,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION TASK 3/12/2025 Kim Planchard 165"
@@ -23076,7 +23188,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION TASK 3/12/2025 Kim Planchard 164"
@@ -23097,7 +23208,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 3/12/2025 Johnathan Wong 138, 139, 140, 141, 142, 143, 144, 145, 147, 148, 149, 150, 151, 146"
@@ -23118,7 +23228,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 3/12/2025 Maria Dudnik 222 223 224"
@@ -23139,7 +23248,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 988059,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 2 Dec, 2025 Johnathan Wong 93 96 92 91 95"
@@ -23160,7 +23268,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION TASK 2 Dec, 2025 Simone Mercedes Launerts -  144 Trustice Brickhouse - 15762"
@@ -23202,7 +23309,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION Kenneth Rivas 118 IRs"
@@ -23223,7 +23329,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION Jasmine Palacios 339"
@@ -23244,7 +23349,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "ANNOTATION Kenneth Rivas - 118 Anny Cai - 109 Kim Planchard - 159 Tirzah Hawkins 100 Tirzah Hawkins 97"
@@ -23265,7 +23369,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986947,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE -  Connor Weiss: 156 - Liliya Yakubovskaya: 125 - Tatiana Tvetcova: 20 - Violetta Kim: 130, 133, 134, 200, 201, 202, 203, 204, 205, 206, 207, 208 - Zijin Tan: 533"
@@ -23286,7 +23389,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 986997,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE Rebecca Kling 86 84 85 83 89 91 88 87 90 92"
@@ -23307,7 +23409,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 985601,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 29/11/2025 ~  Simone Mercedes Launerts 147, 148, 149, 150, 151, 152, 153 ~ Maria Dudnik 139, 141, 140, 142, 143 ~ Zijin Tan 192"
@@ -23328,7 +23429,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 985602,
       "paymentInvoiceStatus": "Approved",
       "description": "Annotation Task - Maria Dudnik 124"
@@ -23370,7 +23470,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 982489,
       "paymentInvoiceStatus": "Approved",
       "description": "2/11/2025 Annotation task Rebecca Kling - 32 Tirzah Hawkins - 92 Rosalinda Aquino - 812"
@@ -23412,7 +23511,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 983833,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 27/11/2025 28 item Assigned 58_p1_od_video-480_singular_display.mov, 58_p2_20251127_162817_2fab020e.mp4, 160_p1_mcp_video-1541_singular_display.MOV, 160_p1_mcp_video-1541_singular_display.MOV, 59_p1_od_video-477_singular_display.mov, 59_p2_20251127_105208_a4d64342.mp4, 161_p1_mcp_video-1569_singular_display.MOV, 161_p2_video-1548_singular_display.MOV, 159_p1_video-1527_singular_display.MOV, 159_p2_video-1536_singular_display.MOV, 138_p1_od_video-1207_singular_display.mov, 138_p2_video-1210_singu"
@@ -23433,7 +23531,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 983833,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 26/11/2025 38 from YK Task Completed 12 from Hanh TE Task Completed"
@@ -23475,7 +23572,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 983833,
       "paymentInvoiceStatus": "Approved",
       "description": "Triage William Shin 73_p1_251120_NYC_5147_P1_Pass_Anny.mp4 73_p2_251120_NYC_5147_P2_Pass_Kadira.mp4 81_p1_251120_NYC_5267_P1_Pass_Thierno.mp4 81_p2_251120_NYC_5267_P2_Pass_Bismark.mp4 102_p1_251120_NYC_15219_P1_Pass_Rosalinda.mp4 102_p2_251120_NYC_15219_P2_Pass_Claire.mp4 122_p1_251120_NYC_5117_P1_Pass_Jasmin.mp4 122_p2_251120_NYC_5117_P2_Pass_Dylan.mp4 104_p1_251120_NYC_25078_P1_Pass_Rosalinda.mp4 104_p2_251120_NYC_25078_P2_Pass_Claire.mp4 94_p1_251120_NYC_5119_P1_Pass_Rosalinda.mp4 94_p2_251120_NYC_5119_P"
@@ -23517,7 +23613,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 982489,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE TASK 11/25/2025 - Jeremiah Smith ~ 25_p1_251121_ATL_10214_P1_Pass_Reesa.mp4 ~ 25_p2_251121_ATL_10214_P2_Pass_Sydney.mp4 ~ 27_p1_251121_ATL_15125_P1_Pass_Reesa.mp4 ~ 27_p2_251121_ATL_15125_P2_Pass_Sydney.mp4 ~ 23_p1_251121_ATL_10167_P1_Pass_Reesa.mp4 ~ 23_p2_251121_ATL_10167_P2_Pass_Sydney.mp4 ~ 20_p1_251121_ATL_10000_P1_Pass_Tony.mp4 ~ 20_p2_251121_ATL_10000_P2_Pass_Tavion.mp4 ~ 19_p1_251121_ATL_5187_P1_Pass_Tony.mp4 ~ 19_p2_251121_ATL_5187_P2_Pass_Tavion.mp4 ~ 22_p1_251121_ATL_10189_P1_Pass_Reesa.mp"
@@ -23538,7 +23633,6 @@
       "companyName": "Global Research",
       "taskCategory": "QA - Annotation",
       "testCycleId": null,
-      "testCycleName": null,
       "paymentInvoiceId": 982486,
       "paymentInvoiceStatus": "Approved",
       "description": "TRIAGE 230_p1_251117_NYC_25016_P1_Pass_Jasmine.mp4 230_p2_251117_NYC_25016_P2_Pass_Hailey.mp4 825_p1_251112_NYC_40166_P1_Pass_Jasmine.mp4 825_p2_251112_NYC_40166_P2_Pass_Hailey.mp4 192_p1_20167_P1_Zi.mp4 192_p2_20167_P2_Omar.mp4 193_p1_25010_P1Zi.mp4 193_p2_25010_P2_Omar.mp4 4_p1_105_P1_Sha-Nese.mp4 4_p2_105_p2_peach.mp4 232_p1_251117_NYC_25079_P1_Pass_Jasmine.mp4 232_p2_251117_NYC_25079_P2_Pass_Hailey.mp4 226_p1_251117_NYC_136_P1_Pass_Jasmine.mp4 226_p2_251117_NYC_136_P2_Pass_Hailey.mp4"
@@ -23899,6 +23993,26 @@
       "paymentInvoiceId": 971666,
       "paymentInvoiceStatus": "Approved",
       "description": "ND 74515 MESSAGE ACTION MENU AND MARKDOWN Desktop ~ MESSAGE ACTION MENU AND MARKDOWN iOS ~ LEFT HAND NAVIGATION (LHN) iOS ~ LEFT HAND NAVIGATION (LHN) Desktop ~ LEFT HAND NAVIGATION (LHN) mWeb ~"
+    },
+    {
+      "id": 3249858,
+      "workDate": 1762473600000,
+      "createDate": 1762533236000,
+      "timeInMinutes": 78,
+      "statusId": 2,
+      "status": "Discarded",
+      "purchaseOrderId": 25574,
+      "projectId": 148,
+      "projectName": "Expensify",
+      "productId": 19663,
+      "productName": "OldDot - Expensify (Classic app)",
+      "companyId": 12102,
+      "companyName": "Expensify",
+      "taskCategory": "OldDot - Regression",
+      "testCycleId": 524298,
+      "testCycleName": "Expensify OldDot - PR & Regression - 11/2025",
+      "paymentInvoiceId": null,
+      "description": "566057 Old Dot - LOGIN"
     },
     {
       "id": 3248519,
@@ -28098,6 +28212,26 @@
       "testCycleName": "Expensify NewDot - PR & Regression - 01/2025",
       "paymentInvoiceId": 780806,
       "paymentInvoiceStatus": "Approved",
+      "description": "55208 MESSAGE ACTION MENU AND MARKDOWN Desktop  MESSAGE ACTION MENU AND MARKDOWN iOS  LEFT HAND NAVIGATION (LHN) Desktop  SEARCH & CHAT SWITCHER iOS  SETTINGS ACROSS MUTLIPLE DEVICES iOS  CONTROL WORKSPACE Desktop "
+    },
+    {
+      "id": 2559169,
+      "workDate": 1736812800000,
+      "createDate": 1737010478000,
+      "timeInMinutes": 370,
+      "statusId": 2,
+      "status": "Discarded",
+      "purchaseOrderId": 21799,
+      "projectId": 148,
+      "projectName": "Expensify",
+      "productId": 26469,
+      "productName": "NewDot - New Expensify",
+      "companyId": 12102,
+      "companyName": "Expensify",
+      "taskCategory": "NewDot - Regression",
+      "testCycleId": 487710,
+      "testCycleName": "Expensify NewDot - PR & Regression - 01/2025",
+      "paymentInvoiceId": null,
       "description": "55208 MESSAGE ACTION MENU AND MARKDOWN Desktop  MESSAGE ACTION MENU AND MARKDOWN iOS  LEFT HAND NAVIGATION (LHN) Desktop  SEARCH & CHAT SWITCHER iOS  SETTINGS ACROSS MUTLIPLE DEVICES iOS  CONTROL WORKSPACE Desktop "
     },
     {
