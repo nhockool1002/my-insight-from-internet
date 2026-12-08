@@ -171,6 +171,7 @@
     border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary);
   }
   .filter-row .range-sep { color: var(--text-muted); font-size: 13px; }
+  .month-granularity-row { margin-bottom: var(--space-3); }
 
   /* Shared SVG axis-label style (heatmap + month chart both use this class) */
   .axis-label { font-size: 10.5px; fill: var(--text-secondary); font-family: var(--font-mono); }
@@ -370,6 +371,11 @@
   <div class="card">
     <h2>Thu nhập theo tháng</h2>
     <div class="card-sub">Toàn bộ lịch sử &mdash; di chuột vào từng cột để xem chi tiết</div>
+    <div class="filter-row month-granularity-row" id="monthGranularityRow">
+      <button type="button" class="chip active" data-granularity="month" aria-pressed="true">Tháng</button>
+      <button type="button" class="chip" data-granularity="quarter">Quý</button>
+      <button type="button" class="chip" data-granularity="year">Năm</button>
+    </div>
     <div class="month-chart"><svg id="monthSvg" viewBox="0 0 1040 260" preserveAspectRatio="xMinYMin meet"></svg></div>
     <div class="month-legend" id="monthLegend"></div>
   </div>
@@ -434,6 +440,11 @@
   <div class="card">
     <h2>Thu nhập theo tháng</h2>
     <div class="card-sub">Toàn bộ lịch sử &mdash; di chuột vào từng cột để xem chi tiết</div>
+    <div class="filter-row month-granularity-row" id="monthGranularityRowU">
+      <button type="button" class="chip active" data-granularity="month" aria-pressed="true">Tháng</button>
+      <button type="button" class="chip" data-granularity="quarter">Quý</button>
+      <button type="button" class="chip" data-granularity="year">Năm</button>
+    </div>
     <div class="month-chart"><svg id="monthSvgU" viewBox="0 0 1040 260" preserveAspectRatio="xMinYMin meet"></svg></div>
     <div class="month-legend" id="monthLegendU"></div>
   </div>
@@ -655,8 +666,39 @@ const MONTH_BUCKETS = [
   { max: 2000,      varName: '--series-8', label: '$1,000–2,000' }, // red
   { max: Infinity,  varName: '--series-7', label: '> $2,000' },     // violet
 ];
-function monthBucketFor(earning) {
-  return MONTH_BUCKETS.find(b => earning < b.max) || MONTH_BUCKETS[MONTH_BUCKETS.length - 1];
+function monthBucketFor(earning, scale = 1) {
+  const scaled = earning / scale;
+  return MONTH_BUCKETS.find(b => scaled < b.max) || MONTH_BUCKETS[MONTH_BUCKETS.length - 1];
+}
+
+// Period aggregation for the monthly-earning chart's month/quarter/year toggle.
+function periodKeyFor(dateStr, granularity) {
+  const [yy, mm] = dateStr.slice(0, 7).split('-');
+  if (granularity === 'year') return yy;
+  if (granularity === 'quarter') return `${yy}-Q${Math.floor((parseInt(mm, 10) - 1) / 3) + 1}`;
+  return `${yy}-${mm}`;
+}
+function periodLabelFor(key, granularity) {
+  if (granularity === 'year') return key;
+  if (granularity === 'quarter') {
+    const [yy, q] = key.split('-Q');
+    return `Q${q}'${yy.slice(2)}`;
+  }
+  const [yy, mm] = key.split('-');
+  return MONTH_NAMES_VI[parseInt(mm, 10) - 1] + "'" + yy.slice(2);
+}
+// Buckets are tuned for monthly totals — widen them proportionally for quarter/year views.
+function bucketScaleFor(granularity) {
+  return granularity === 'year' ? 12 : granularity === 'quarter' ? 3 : 1;
+}
+function wireGranularityRow(rowId, onChange) {
+  document.querySelectorAll(`#${rowId} .chip`).forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll(`#${rowId} .chip`).forEach(c => { c.classList.remove('active'); c.removeAttribute('aria-pressed'); });
+      chip.classList.add('active'); chip.setAttribute('aria-pressed', 'true');
+      onChange(chip.dataset.granularity);
+    });
+  });
 }
 
 function initApplause(data, rates) {
@@ -1062,15 +1104,17 @@ function initApplause(data, rates) {
   }
 
   // ---- monthly earnings trend ----
+  let monthGranularity = 'month';
   function renderMonthChart() {
     const byMonth = {};
     entries.forEach(e => {
-      const key = e.date.slice(0,7);
+      const key = periodKeyFor(e.date, monthGranularity);
       if (!byMonth[key]) byMonth[key] = { earning: 0, hours: 0 };
       byMonth[key].earning += e.earning;
       byMonth[key].hours += e.hours;
     });
     const months = Object.keys(byMonth).sort();
+    const bucketScale = bucketScaleFor(monthGranularity);
     const svg = document.getElementById('monthSvg');
     svg.innerHTML = '';
     const ns = 'http://www.w3.org/2000/svg';
@@ -1101,7 +1145,9 @@ function initApplause(data, rates) {
       const h = (v / max) * plotH;
       const x = padL + i * (plotW / months.length) + barGap / 2;
       const y = padT + plotH - h;
-      const bucket = monthBucketFor(v);
+      const bucket = monthBucketFor(v, bucketScale);
+      const periodLabel = periodLabelFor(m, monthGranularity);
+      const periodWord = monthGranularity === 'year' ? 'Năm' : monthGranularity === 'quarter' ? 'Quý' : 'Tháng';
       const rect = document.createElementNS(ns, 'rect');
       rect.setAttribute('x', x); rect.setAttribute('y', y);
       rect.setAttribute('width', barW); rect.setAttribute('height', Math.max(1, h));
@@ -1110,8 +1156,8 @@ function initApplause(data, rates) {
       rect.style.fill = `var(${bucket.varName})`;
       wireHover(
         rect,
-        () => `<div>${m}</div><div><b>$${fmtMoney(v)}</b> &middot; ${fmtHours(byMonth[m].hours)}h</div><div>${bucket.label}</div>`,
-        `Tháng ${m}: $${fmtMoney(v)}, ${fmtHours(byMonth[m].hours)} giờ, mức ${bucket.label}`
+        () => `<div>${periodLabel}</div><div><b>$${fmtMoney(v)}</b> &middot; ${fmtHours(byMonth[m].hours)}h</div><div>${bucket.label}</div>`,
+        `${periodWord} ${periodLabel}: $${fmtMoney(v)}, ${fmtHours(byMonth[m].hours)} giờ, mức ${bucket.label}`
       );
       svg.appendChild(rect);
 
@@ -1119,8 +1165,7 @@ function initApplause(data, rates) {
         const t = document.createElementNS(ns, 'text');
         t.setAttribute('x', x + barW / 2); t.setAttribute('y', H - 8);
         t.setAttribute('text-anchor', 'middle'); t.setAttribute('class', 'axis-label');
-        const [yy, mm] = m.split('-');
-        t.textContent = MONTH_NAMES_VI[parseInt(mm,10)-1] + "'" + yy.slice(2);
+        t.textContent = periodLabel;
         svg.appendChild(t);
       }
     });
@@ -1135,6 +1180,8 @@ function initApplause(data, rates) {
       legend.appendChild(item);
     });
   }
+
+  wireGranularityRow('monthGranularityRow', g => { monthGranularity = g; renderMonthChart(); });
 
   renderHeatmap();
   renderWeekChart();
@@ -1453,13 +1500,15 @@ function initUtest(data) {
   }
 
   // ---- monthly earnings trend ----
+  let monthGranularityU = 'month';
   function renderMonthChartU() {
     const byMonth = {};
     entries.forEach(e => {
-      const key = e.date.slice(0,7);
+      const key = periodKeyFor(e.date, monthGranularityU);
       byMonth[key] = (byMonth[key] || 0) + e.amount;
     });
     const months = Object.keys(byMonth).sort();
+    const bucketScale = bucketScaleFor(monthGranularityU);
     const svg = document.getElementById('monthSvgU');
     svg.innerHTML = '';
     const ns = 'http://www.w3.org/2000/svg';
@@ -1489,7 +1538,9 @@ function initUtest(data) {
       const h = (v / max) * plotH;
       const x = padL + i * (plotW / months.length) + barGap / 2;
       const y = padT + plotH - h;
-      const bucket = monthBucketFor(v);
+      const bucket = monthBucketFor(v, bucketScale);
+      const periodLabel = periodLabelFor(m, monthGranularityU);
+      const periodWord = monthGranularityU === 'year' ? 'Năm' : monthGranularityU === 'quarter' ? 'Quý' : 'Tháng';
       const rect = document.createElementNS(ns, 'rect');
       rect.setAttribute('x', x); rect.setAttribute('y', y);
       rect.setAttribute('width', barW); rect.setAttribute('height', Math.max(1, h));
@@ -1498,8 +1549,8 @@ function initUtest(data) {
       rect.style.fill = `var(${bucket.varName})`;
       wireHover(
         rect,
-        () => `<div>${m}</div><div><b>$${fmtMoney(v)}</b></div><div>${bucket.label}</div>`,
-        `Tháng ${m}: $${fmtMoney(v)}, mức ${bucket.label}`
+        () => `<div>${periodLabel}</div><div><b>$${fmtMoney(v)}</b></div><div>${bucket.label}</div>`,
+        `${periodWord} ${periodLabel}: $${fmtMoney(v)}, mức ${bucket.label}`
       );
       svg.appendChild(rect);
 
@@ -1507,8 +1558,7 @@ function initUtest(data) {
         const t = document.createElementNS(ns, 'text');
         t.setAttribute('x', x + barW / 2); t.setAttribute('y', H - 8);
         t.setAttribute('text-anchor', 'middle'); t.setAttribute('class', 'axis-label');
-        const [yy, mm] = m.split('-');
-        t.textContent = MONTH_NAMES_VI[parseInt(mm,10)-1] + "'" + yy.slice(2);
+        t.textContent = periodLabel;
         svg.appendChild(t);
       }
     });
@@ -1523,6 +1573,8 @@ function initUtest(data) {
       legend.appendChild(item);
     });
   }
+
+  wireGranularityRow('monthGranularityRowU', g => { monthGranularityU = g; renderMonthChartU(); });
 
   renderTypeFilterChips();
   renderHeatmapU();
