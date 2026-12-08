@@ -180,6 +180,25 @@
   .heatmap-scroll { overflow-x: auto; padding-bottom: 6px; }
   .heatmap-legend { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--text-muted); justify-content: flex-end; margin-top: var(--space-2); }
   .heatmap-legend .sw { width: 11px; height: 11px; border-radius: 2px; display: inline-block; }
+
+  /* Rainbow flashing background for heatmap days worked > 8h */
+  @keyframes rainbow-flash {
+    0%   { fill: #ff2d55; opacity: 1; }
+    14%  { fill: #ff9500; opacity: .5; }
+    28%  { fill: #ffea00; opacity: 1; }
+    42%  { fill: #34ff6b; opacity: .5; }
+    57%  { fill: #00e5ff; opacity: 1; }
+    71%  { fill: #2979ff; opacity: .5; }
+    85%  { fill: #c400ff; opacity: 1; }
+    100% { fill: #ff2d55; opacity: .5; }
+  }
+  #heatmapSvg rect.rainbow-day { animation: rainbow-flash 1.6s linear infinite; }
+
+  /* Neon rainbow mouse trail overlay */
+  #mouseTrailCanvas {
+    position: fixed; inset: 0; width: 100vw; height: 100vh;
+    pointer-events: none; z-index: 9999;
+  }
   #heatmapSvg rect { cursor: pointer; }
   #heatmapSvg rect:hover, #heatmapSvg rect:focus-visible { stroke: var(--series-1); stroke-width: 1.5px; }
 
@@ -954,6 +973,7 @@ function initApplause(data, rates) {
       rect.setAttribute('height', cell);
       rect.setAttribute('rx', 2);
       rect.setAttribute('fill', colorFor(d.hours));
+      if (d.hours > 8) rect.classList.add('rainbow-day');
       wireHover(
         rect,
         () => {
@@ -1581,6 +1601,82 @@ function initUtest(data) {
   renderMonthChartU();
   render();
 }
+
+// ---- Neon rainbow mouse trail (cosmetic, independent of tab data) ----
+(function initMouseTrail() {
+  const canvas = document.createElement('canvas');
+  canvas.id = 'mouseTrailCanvas';
+  document.body.appendChild(canvas);
+  const ctx = canvas.getContext('2d');
+
+  let w, h;
+  function resize() {
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const trail = [];
+  const MAX_AGE = 750; // ms a point stays visible
+  const MAX_POINTS = 200;
+  let hue = 0;
+
+  // Densify fast mouse jumps into short hops so the curve below has enough
+  // points to stay smooth even when pointermove sampling is sparse.
+  function addPoint(x, y) {
+    const last = trail[trail.length - 1];
+    if (last) {
+      const dx = x - last.x, dy = y - last.y;
+      const dist = Math.hypot(dx, dy);
+      const steps = Math.min(10, Math.floor(dist / 5));
+      for (let s = 1; s <= steps; s++) {
+        trail.push({ x: last.x + dx * s / (steps + 1), y: last.y + dy * s / (steps + 1), t: performance.now() });
+      }
+    }
+    trail.push({ x, y, t: performance.now() });
+    if (trail.length > MAX_POINTS) trail.splice(0, trail.length - MAX_POINTS);
+  }
+  window.addEventListener('pointermove', e => addPoint(e.clientX, e.clientY), { passive: true });
+  window.addEventListener('touchmove', e => {
+    const t = e.touches[0];
+    if (t) addPoint(t.clientX, t.clientY);
+  }, { passive: true });
+
+  function frame(now) {
+    ctx.clearRect(0, 0, w, h);
+    while (trail.length && now - trail[0].t > MAX_AGE) trail.shift();
+
+    const n = trail.length;
+    if (n > 2) {
+      hue = (hue + 1.4) % 360;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      // Quadratic-curve through midpoints (classic freehand-smoothing trick)
+      // so the ribbon flows instead of showing straight jagged segments.
+      for (let i = 1; i < n - 1; i++) {
+        const prev = trail[i - 1], curr = trail[i], next = trail[i + 1];
+        const age = now - curr.t;
+        const lifeFrac = 1 - age / MAX_AGE;
+        if (lifeFrac <= 0) continue;
+        const midPrev = { x: (prev.x + curr.x) / 2, y: (prev.y + curr.y) / 2 };
+        const midNext = { x: (curr.x + next.x) / 2, y: (curr.y + next.y) / 2 };
+        const pointHue = (hue + i * 2.5) % 360;
+        ctx.strokeStyle = `hsla(${pointHue}, 100%, 62%, ${lifeFrac * 0.9})`;
+        ctx.shadowColor = `hsla(${pointHue}, 100%, 68%, ${lifeFrac})`;
+        ctx.shadowBlur = 18;
+        ctx.lineWidth = Math.max(1.2, lifeFrac * 10);
+        ctx.beginPath();
+        ctx.moveTo(midPrev.x, midPrev.y);
+        ctx.quadraticCurveTo(curr.x, curr.y, midNext.x, midNext.y);
+        ctx.stroke();
+      }
+      ctx.shadowBlur = 0;
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
 </script>
 </body>
 </html>
