@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T17:48:05.083367",
-  "count": 1693,
+  "lastUpdated": "2026-12-09T17:50:35.936611",
+  "count": 1695,
   "entries": [
     {
       "id": 4139714,
@@ -82,6 +82,46 @@
       "testCycleName": "Patreon (Android) - Regression & Exploratory 12/04/2026",
       "paymentInvoiceId": null,
       "description": "90 Testcase Triage"
+    },
+    {
+      "id": 4142277,
+      "workDate": 1796774400000,
+      "createDate": 1796813383000,
+      "timeInMinutes": 62,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 565455,
+      "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
+      "paymentInvoiceId": null,
+      "description": "🇮🇹 Cycle #565455 - 12599855\t-  12564150 - 12596290"
+    },
+    {
+      "id": 4142276,
+      "workDate": 1796774400000,
+      "createDate": 1796813383000,
+      "timeInMinutes": 98,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 565521,
+      "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
+      "paymentInvoiceId": null,
+      "description": "🇨🇭 Cycle #565521 - 12617124\t- 12614562\t- 12613070\t- 12613090"
     },
     {
       "id": 4139693,
