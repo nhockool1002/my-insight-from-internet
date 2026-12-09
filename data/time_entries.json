@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T17:50:35.936611",
+  "lastUpdated": "2026-12-09T17:55:42.072607",
   "count": 1695,
   "entries": [
     {
@@ -67,7 +67,7 @@
       "id": 4142265,
       "workDate": 1796774400000,
       "createDate": 1796813115000,
-      "timeInMinutes": 308,
+      "timeInMinutes": 188,
       "statusId": 1,
       "status": "Pending",
       "purchaseOrderId": 27432,
@@ -81,7 +81,7 @@
       "testCycleId": 568223,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 12/04/2026",
       "paymentInvoiceId": null,
-      "description": "90 Testcase Triage"
+      "description": "62 Testcase Triage"
     },
     {
       "id": 4142277,
