@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-10T12:23:15.774755",
-  "count": 1699,
+  "lastUpdated": "2026-12-11T08:58:13.284106",
+  "count": 1701,
   "entries": [
     {
       "id": 4144479,
@@ -62,6 +62,46 @@
       "paymentInvoiceId": 1222129,
       "paymentInvoiceStatus": "Pending",
       "description": "Reflect ID 431675 / 375088 / 376669 / 427215 / 407046"
+    },
+    {
+      "id": 4146982,
+      "workDate": 1796860800000,
+      "createDate": 1796954094000,
+      "timeInMinutes": 30,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 25574,
+      "projectId": 148,
+      "projectName": "Expensify",
+      "productId": 26469,
+      "productName": "NewDot - New Expensify",
+      "companyId": 12102,
+      "companyName": "Expensify",
+      "taskCategory": "NewDot - Pull Request",
+      "testCycleId": 567430,
+      "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
+      "paymentInvoiceId": null,
+      "description": "NewDot - 109504 - PR tasks"
+    },
+    {
+      "id": 4146981,
+      "workDate": 1796860800000,
+      "createDate": 1796954094000,
+      "timeInMinutes": 240,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 25574,
+      "projectId": 148,
+      "projectName": "Expensify",
+      "productId": 26469,
+      "productName": "NewDot - New Expensify",
+      "companyId": 12102,
+      "companyName": "Expensify",
+      "taskCategory": "NewDot - Regression",
+      "testCycleId": 567430,
+      "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
+      "paymentInvoiceId": null,
+      "description": "NewDot - 109504 - Regression tasks"
     },
     {
       "id": 4139714,
