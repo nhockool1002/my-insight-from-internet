@@ -172,6 +172,8 @@
   }
   .filter-row .range-sep { color: var(--text-muted); font-size: 13px; }
   .month-granularity-row { margin-bottom: var(--space-3); }
+  .topup-toggle { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-secondary); cursor: pointer; user-select: none; min-height: 44px; }
+  .topup-toggle input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--series-1); cursor: pointer; }
 
   /* Shared SVG axis-label style (heatmap + month chart both use this class) */
   .axis-label { font-size: 10.5px; fill: var(--text-secondary); font-family: var(--font-mono); }
@@ -357,6 +359,8 @@
     <input type="date" id="toDate">
   </div>
 
+  <div class="filter-row" id="topupToggleRow" hidden></div>
+
   <div class="kpi-row" id="kpiRow"></div>
 
   <div class="card">
@@ -523,10 +527,13 @@ const ICON_MOON = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 1
   applyIcon();
 })();
 
-function rateForProject(projectName, rates) {
+function rateForProject(projectName, rates, useTopUp = true) {
   const p = rates.projectRates[projectName];
   if (!p) return { rate: rates.defaultRatePerHour, label: rates.defaultRatePerHour.toFixed(2) };
-  if (p.topUpToRatePerHour) return { rate: p.topUpToRatePerHour, label: p.ratePerHour.toFixed(2) + ' → ' + p.topUpToRatePerHour.toFixed(2) + ' (bù trừ)' };
+  if (p.topUpToRatePerHour) {
+    if (useTopUp) return { rate: p.topUpToRatePerHour, label: p.ratePerHour.toFixed(2) + ' → ' + p.topUpToRatePerHour.toFixed(2) + ' (bù trừ)' };
+    return { rate: p.ratePerHour, label: p.ratePerHour.toFixed(2) + ' (thực tế)' };
+  }
   return { rate: p.ratePerHour, label: p.ratePerHour.toFixed(2) };
 }
 
@@ -721,21 +728,51 @@ function wireGranularityRow(rowId, onChange) {
 }
 
 function initApplause(data, rates) {
-  const entries = data.entries.map(e => {
-    const r = rateForProject(e.projectName, rates);
-    const hours = e.timeInMinutes / 60;
-    return Object.assign({}, e, { hours, rate: r.rate, rateLabel: r.label, earning: hours * r.rate, date: isoDate(e.workDate) });
-  });
-  const projectColor = buildColorMap(entries, e => e.projectName, e => e.earning);
+  const topUpProjects = Object.entries(rates.projectRates).filter(([, v]) => v.topUpToRatePerHour);
+
+  // ---- state ----
+  let range = 'all';
+  let customFrom = null, customTo = null;
+  let useTopUp = true;
+
+  function buildEntries() {
+    return data.entries.map(e => {
+      const r = rateForProject(e.projectName, rates, useTopUp);
+      const hours = e.timeInMinutes / 60;
+      return Object.assign({}, e, { hours, rate: r.rate, rateLabel: r.label, earning: hours * r.rate, date: isoDate(e.workDate) });
+    });
+  }
+  let entries = buildEntries();
+  let projectColor = buildColorMap(entries, e => e.projectName, e => e.earning);
 
   document.getElementById('headerSub').innerHTML =
     `${fmtInt(entries.length)} time entries &middot; cập nhật lần cuối <b>${new Date(data.lastUpdated).toLocaleString('vi-VN')}</b>`;
   document.getElementById('footerNote').textContent =
     `Đơn giá mặc định $${rates.defaultRatePerHour.toFixed(2)}/giờ. Ngoại lệ: ${Object.entries(rates.projectRates).map(([k,v]) => k + ' ($' + (v.topUpToRatePerHour || v.ratePerHour).toFixed(2) + '/giờ' + (v.topUpToRatePerHour ? ', bù trừ từ $' + v.ratePerHour.toFixed(2) : '') + ')').join(', ')}.`;
 
-  // ---- state ----
-  let range = 'all';
-  let customFrom = null, customTo = null;
+  if (topUpProjects.length) {
+    const toggleRow = document.getElementById('topupToggleRow');
+    toggleRow.hidden = false;
+    const label = document.createElement('label');
+    label.className = 'topup-toggle';
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.id = 'topupToggle';
+    checkbox.checked = true;
+    const text = document.createElement('span');
+    text.textContent = 'Tính bù trừ (' + topUpProjects.map(([k, v]) => `${k}: $${v.ratePerHour.toFixed(2)} → $${v.topUpToRatePerHour.toFixed(2)}/giờ`).join(', ') + ') — tắt để xem số thực tế';
+    label.appendChild(checkbox); label.appendChild(text);
+    toggleRow.appendChild(label);
+    checkbox.addEventListener('change', () => {
+      useTopUp = checkbox.checked;
+      entries = buildEntries();
+      projectColor = buildColorMap(entries, e => e.projectName, e => e.earning);
+      renderHeatmap();
+      renderWeekChart();
+      renderMonthChart();
+      render();
+    });
+  }
 
   function currentMonthHalf(which) {
     const now = new Date();
