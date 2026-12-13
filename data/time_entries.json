@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T09:34:55.502056",
-  "count": 1749,
+  "lastUpdated": "2026-12-13T09:43:42.087669",
+  "count": 1750,
   "entries": [
     {
       "id": 4151798,
@@ -163,28 +163,8 @@
       "description": "[APPQA-207441] (PATCH-11310) Software Patching: Post-Remediation Scan After Apply - Latest Supported Windows NinjaWPM 2"
     },
     {
-      "id": 4151797,
-      "workDate": 1797033600000,
-      "createDate": 1797129060000,
-      "timeInMinutes": 20,
-      "statusId": 1,
-      "status": "Pending",
-      "purchaseOrderId": 26505,
-      "projectId": 4472,
-      "projectName": "NinjaOne",
-      "productId": 36097,
-      "productName": "NinjaOne - Patch Management",
-      "companyId": 13634,
-      "companyName": "NinjaOne",
-      "taskCategory": "DT Test Case Execution",
-      "testCycleId": 568651,
-      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
-      "paymentInvoiceId": null,
-      "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Currently online 2"
-    },
-    {
       "id": 4151789,
-      "workDate": 1797033600000,
+      "workDate": 1797120000000,
       "createDate": 1797129060000,
       "timeInMinutes": 41,
       "statusId": 1,
@@ -204,7 +184,7 @@
     },
     {
       "id": 4151788,
-      "workDate": 1797033600000,
+      "workDate": 1797120000000,
       "createDate": 1797129060000,
       "timeInMinutes": 18,
       "statusId": 1,
@@ -224,7 +204,7 @@
     },
     {
       "id": 4151787,
-      "workDate": 1797033600000,
+      "workDate": 1797120000000,
       "createDate": 1797129060000,
       "timeInMinutes": 17,
       "statusId": 1,
@@ -241,6 +221,26 @@
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": null,
       "description": "[APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Rejected Software Patches False 23"
+    },
+    {
+      "id": 4151797,
+      "workDate": 1797033600000,
+      "createDate": 1797129060000,
+      "timeInMinutes": 20,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": null,
+      "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Currently online 2"
     },
     {
       "id": 4151786,
@@ -962,6 +962,26 @@
       "paymentInvoiceId": 1222413,
       "paymentInvoiceStatus": "Pending",
       "description": "Documents flow reviewing"
+    },
+    {
+      "id": 4151799,
+      "workDate": 1796947200000,
+      "createDate": 1797129449000,
+      "timeInMinutes": 41,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 27574,
+      "projectId": 6018,
+      "projectName": "Author's First",
+      "productId": 37742,
+      "productName": "Author's First - Streaming",
+      "companyId": 13764,
+      "companyName": "Authors First",
+      "taskCategory": "Active Cycle Management",
+      "testCycleId": 568893,
+      "testCycleName": "Authors First - Production Testing & Purchases - December 11-14, 2026",
+      "paymentInvoiceId": null,
+      "description": "Draft cycle reviewing & testcase reviewing"
     },
     {
       "id": 4144479,
