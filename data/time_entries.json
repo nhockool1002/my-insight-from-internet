@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-14T11:21:12.747703",
-  "count": 1754,
+  "lastUpdated": "2026-12-14T16:03:14.758338",
+  "count": 1755,
   "entries": [
     {
       "id": 4151798,
@@ -238,8 +238,8 @@
       "workDate": 1797120000000,
       "createDate": 1797221936000,
       "timeInMinutes": 73,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 27701,
       "projectId": 6195,
       "projectName": "Finserv AI Eval Free Trials",
@@ -250,7 +250,8 @@
       "taskCategory": "Tester Communication (Chat, Email, Slack)",
       "testCycleId": 568751,
       "testCycleName": "FinServ - Eno (Capital One AI Digital Assistant) - 12/11/2026",
-      "paymentInvoiceId": null,
+      "paymentInvoiceId": 1226684,
+      "paymentInvoiceStatus": "Pending",
       "description": "Support tester execution testcase & chat monitoring with support"
     },
     {
@@ -258,8 +259,8 @@
       "workDate": 1797120000000,
       "createDate": 1797221850000,
       "timeInMinutes": 116,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -270,7 +271,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
-      "paymentInvoiceId": null,
+      "paymentInvoiceId": 1227903,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207440] (PATCH-10163) Patching: Scheduling (Per Schedule Type) - Scan Update Mac OS Patching Device time Time zone System Time 1"
     },
     {
@@ -314,6 +316,26 @@
       "paymentInvoiceId": 1227903,
       "paymentInvoiceStatus": "Pending",
       "description": "IR Execution - [APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Installed Software Patches False 25"
+    },
+    {
+      "id": 4153803,
+      "workDate": 1797120000000,
+      "createDate": 1797227794000,
+      "timeInMinutes": 97,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": null,
+      "description": "[APPQA-207440] (PATCH-10163) Patching: Scheduling (Per Schedule Type) - Update Scan Mac OS Patching System Time Device time Time zone 2"
     },
     {
       "id": 4151797,
