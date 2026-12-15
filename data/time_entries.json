@@ -1,7 +1,235 @@
 {
-  "lastUpdated": "2026-12-14T16:03:14.758338",
-  "count": 1755,
+  "lastUpdated": "2026-12-15T02:23:38.875891Z",
+  "count": 1767,
   "entries": [
+    {
+      "id": 4156224,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 96,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207441] (PATCH-11353) Patching: Scheduling (Missed Run) - Update Windows Software Device time 2"
+    },
+    {
+      "id": 4156223,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 72,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207441] (PATCH-11353) Patching: Scheduling (Missed Run) - Scan Windows Software System Time 1"
+    },
+    {
+      "id": 4156222,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 29,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Disabled Software Patch Apply 4"
+    },
+    {
+      "id": 4156221,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 33,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Enabled Software Patch Apply 3"
+    },
+    {
+      "id": 4156220,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 36,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Disabled Software Patch Scan 2"
+    },
+    {
+      "id": 4156219,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 32,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Enabled Software Patch Scan 1"
+    },
+    {
+      "id": 4156218,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 38,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207441] (PATCH-11270) Software Patching: Scan Scheduling (Apply Immediately) - Windows Latest version Desktop Windows Desktop and Laptop 2"
+    },
+    {
+      "id": 4156217,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 36,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207440] (PATCH-10158) Patching: Job Activity Validation (Actual Test) - OS Apply Device Dashboard -> Play Button -> Latest Mac 2"
+    },
+    {
+      "id": 4156216,
+      "workDate": 1797206400000,
+      "createDate": 1797301237000,
+      "timeInMinutes": 38,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36097,
+      "productName": "NinjaOne - Patch Management",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Test Case Execution",
+      "testCycleId": 568651,
+      "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "description": "[APPQA-207440] (PATCH-10158) Patching: Job Activity Validation (Actual Test) - OS Scan Device Dashboard -> Play Button -> Latest Mac 1"
+    },
+    {
+      "id": 4155032,
+      "workDate": 1797206400000,
+      "createDate": 1797274828000,
+      "timeInMinutes": 136,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 27432,
+      "projectId": 1858,
+      "projectName": "Patreon",
+      "productId": 30665,
+      "productName": "Patreon (iOS)",
+      "companyId": 13323,
+      "companyName": "Patreon",
+      "taskCategory": "Bug/Issue Triage",
+      "testCycleId": 568847,
+      "testCycleName": "Patreon (iOS) - Regression & Exploratory 12/11/2026",
+      "description": "Issue Triage"
+    },
+    {
+      "id": 4155031,
+      "workDate": 1797206400000,
+      "createDate": 1797274790000,
+      "timeInMinutes": 48,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 27574,
+      "projectId": 6018,
+      "projectName": "Author's First",
+      "productId": 37742,
+      "productName": "Author's First - Streaming",
+      "companyId": 13764,
+      "companyName": "Authors First",
+      "taskCategory": "Bug/Issue Triage",
+      "testCycleId": 568893,
+      "testCycleName": "Authors First - Production Testing & Purchases - December 11-14, 2026",
+      "description": "Issue Triage"
+    },
+    {
+      "id": 4155030,
+      "workDate": 1797206400000,
+      "createDate": 1797274755000,
+      "timeInMinutes": 93,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Test Case Triage",
+      "testCycleId": 565455,
+      "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
+      "description": "6 Testcase Triage"
+    },
     {
       "id": 4151798,
       "workDate": 1797120000000,
@@ -20,7 +248,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Show all 1"
     },
     {
@@ -41,7 +269,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Currently offline 3"
     },
     {
@@ -62,7 +290,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Online in the last 7 days 4"
     },
     {
@@ -83,7 +311,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Online in the last 30 days 5"
     },
     {
@@ -104,7 +332,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Online in the last 60 days 6"
     },
     {
@@ -125,7 +353,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Online in the last 90 days 7"
     },
     {
@@ -146,7 +374,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207441] (PATCH-11310) Software Patching: Post-Remediation Scan After Apply - Latest Supported Windows WINGET 1"
     },
     {
@@ -167,7 +395,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207441] (PATCH-11310) Software Patching: Post-Remediation Scan After Apply - Latest Supported Windows NinjaWPM 2"
     },
     {
@@ -188,7 +416,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207441] (PATCH-11310) Software Patching: Post-Remediation Scan After Apply - Latest Supported Windows CATALOG 3"
     },
     {
@@ -209,7 +437,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Approved Software Patches False 22"
     },
     {
@@ -230,7 +458,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Rejected Software Patches False 23"
     },
     {
@@ -251,7 +479,7 @@
       "testCycleId": 568751,
       "testCycleName": "FinServ - Eno (Capital One AI Digital Assistant) - 12/11/2026",
       "paymentInvoiceId": 1226684,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Support tester execution testcase & chat monitoring with support"
     },
     {
@@ -272,7 +500,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207440] (PATCH-10163) Patching: Scheduling (Per Schedule Type) - Scan Update Mac OS Patching Device time Time zone System Time 1"
     },
     {
@@ -293,7 +521,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Failed Software Patches False 26"
     },
     {
@@ -314,7 +542,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "IR Execution - [APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Installed Software Patches False 25"
     },
     {
@@ -322,8 +550,8 @@
       "workDate": 1797120000000,
       "createDate": 1797227794000,
       "timeInMinutes": 97,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -334,7 +562,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
-      "paymentInvoiceId": null,
+      "paymentInvoiceId": 1227903,
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207440] (PATCH-10163) Patching: Scheduling (Per Schedule Type) - Update Scan Mac OS Patching System Time Device time Time zone 2"
     },
     {
@@ -355,7 +584,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11304) OS Patching Dashboard: Filter: Device State - Currently online 2"
     },
     {
@@ -376,7 +605,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Manual Software Patches False 24"
     },
     {
@@ -397,7 +626,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Installed Software Patches False 25"
     },
     {
@@ -418,7 +647,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11311) Patching Filters: OS/Software Patches - Does not contain Failed Software Patches False 26"
     },
     {
@@ -439,7 +668,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11288) OS Patching Dashboard: Widget: Top 10 Devices with Most Failed Patches 1"
     },
     {
@@ -460,7 +689,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11287) OS Patching Dashboard: Filter: OS Type - Windows 1"
     },
     {
@@ -481,7 +710,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11287) OS Patching Dashboard: Filter: OS Type - Mac 2"
     },
     {
@@ -502,7 +731,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11287) OS Patching Dashboard: Filter: OS Type - Linux 3"
     },
     {
@@ -523,7 +752,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11286) OS Patching Dashboard: Filter: Device Role - Workstation 1"
     },
     {
@@ -544,7 +773,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11286) OS Patching Dashboard: Filter: Device Role - Server 2"
     },
     {
@@ -565,7 +794,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Regular updates 1"
     },
     {
@@ -586,7 +815,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Definition updates 2"
     },
     {
@@ -607,7 +836,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Update rollups 3"
     },
     {
@@ -628,7 +857,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Security updates 4"
     },
     {
@@ -649,7 +878,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Driver updates 5"
     },
     {
@@ -670,7 +899,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Feature packs 7"
     },
     {
@@ -691,7 +920,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Critical updates 8"
     },
     {
@@ -712,7 +941,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Feature updates 6"
     },
     {
@@ -733,7 +962,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Server packs 9"
     },
     {
@@ -754,7 +983,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11285) OS Patching Dashboard: Filter: Patch Category - Unspecified 10"
     },
     {
@@ -775,7 +1004,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11283) OS Patching Filter: OS Patching Enabled - Windows 1"
     },
     {
@@ -796,7 +1025,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11283) OS Patching Filter: OS Patching Enabled - Mac 2"
     },
     {
@@ -817,7 +1046,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11283) OS Patching Filter: OS Patching Enabled - Linux 3"
     },
     {
@@ -838,7 +1067,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11282) OS Patching Dashboard: Device Count by OS Version 1"
     },
     {
@@ -859,7 +1088,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11284) OS Patching Filters: Last OS Patch Install 1"
     },
     {
@@ -880,7 +1109,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207443] (PATCH-11281) OS Patching Dashboard: Widget: Top 5 Patch Failures 1"
     },
     {
@@ -901,7 +1130,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207440] (PATCH-9505) Patching: Simultaneous Scheduled Jobs (Per Patching Type) - Scan Update Mac OS Patching Software System Time Device time Time zone 1"
     },
     {
@@ -922,7 +1151,7 @@
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
       "paymentInvoiceId": 1227903,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "[APPQA-207440] (PATCH-9505) Patching: Simultaneous Scheduled Jobs (Per Patching Type) - Update Scan Mac OS Patching Software System Time Device time Time zone 2"
     },
     {
@@ -943,7 +1172,7 @@
       "testCycleId": 568230,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 12/04/2026",
       "paymentInvoiceId": 1226614,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "13 IR Test Case Triage in 3 test cycle regression."
     },
     {
@@ -964,7 +1193,7 @@
       "testCycleId": 568751,
       "testCycleName": "FinServ - Eno (Capital One AI Digital Assistant) - 12/11/2026",
       "paymentInvoiceId": 1226684,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Support tester."
     },
     {
@@ -984,7 +1213,7 @@
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
       "paymentInvoiceId": 1224813,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "3 Draft Testcycle Reviewing / Slots Reviewing / Testcase Reviewing"
     },
     {
@@ -1005,7 +1234,7 @@
       "testCycleId": 567429,
       "testCycleName": "Expensify OldDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1223841,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "OldDot - 715286 - Regression tasks"
     },
     {
@@ -1026,7 +1255,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 109639 - PR tasks"
     },
     {
@@ -1047,7 +1276,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 109639 - Regression tasks"
     },
     {
@@ -1068,7 +1297,7 @@
       "testCycleId": 565503,
       "testCycleName": "Muse - In-Market Testing for ES (Spain) - T297669463",
       "paymentInvoiceId": 1222958,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "3 Issue triage"
     },
     {
@@ -1089,7 +1318,7 @@
       "testCycleId": 568751,
       "testCycleName": "FinServ - Eno (Capital One AI Digital Assistant) - 12/11/2026",
       "paymentInvoiceId": 1226684,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft cycles reviewing"
     },
     {
@@ -1109,7 +1338,7 @@
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
       "paymentInvoiceId": 1222413,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Documents flow reviewing"
     },
     {
@@ -1130,7 +1359,7 @@
       "testCycleId": 568893,
       "testCycleName": "Authors First - Production Testing & Purchases - December 11-14, 2026",
       "paymentInvoiceId": 1227781,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft cycle reviewing & testcase reviewing"
     },
     {
@@ -1151,7 +1380,7 @@
       "testCycleId": 568230,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 12/04/2026",
       "paymentInvoiceId": 1226614,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "80 Testcase Triage"
     },
     {
@@ -1172,7 +1401,7 @@
       "testCycleId": 568223,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 12/04/2026",
       "paymentInvoiceId": 1224811,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12608064,12608090,12608093,12608110,12608113,12608148,12608149,12608150,12608151,12608199,12608201,12608203,12608204,12608229,12608232,12608235,12608236,12608240,12608242,12608243,12608244,12608249,12608250,12608251,12608253,12608254,12608255,12608258,12608261,12608263,12608264,12608266,12608268,12608271,12608273,12608303,12608306,12608310,12608313,12608317,12608330,12608596,12608803,12608806,12608807,12608808,12608809"
     },
     {
@@ -1192,7 +1421,7 @@
       "taskCategory": "Maintenance",
       "testCycleId": null,
       "paymentInvoiceId": 1222129,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Reflect ID 431675 / 375088 / 376669 / 427215 / 407046"
     },
     {
@@ -1213,7 +1442,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 109504 - PR tasks"
     },
     {
@@ -1234,7 +1463,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 109504 - Regression tasks"
     },
     {
@@ -1255,7 +1484,7 @@
       "testCycleId": 567404,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
       "paymentInvoiceId": 1224810,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Triage (12581907,12581906,12581905,12581904,12581903,12581901,12581902,12581900,12581899,12581898,12581897,12581896,12581895,12581894,12581893,12581892,12581891,12581890,12581889,12581888)"
     },
     {
@@ -1276,7 +1505,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 109349 - PR tasks"
     },
     {
@@ -1297,7 +1526,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 109349 - Regression tasks"
     },
     {
@@ -1318,7 +1547,7 @@
       "testCycleId": 568223,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 12/04/2026",
       "paymentInvoiceId": 1224811,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "62 Testcase Triage"
     },
     {
@@ -1339,7 +1568,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1221966,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "🇮🇹 Cycle #565455 - 12599855\t-  12564150 - 12596290"
     },
     {
@@ -1360,7 +1589,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "🇨🇭 Cycle #565521 - 12617124\t- 12614562\t- 12613070\t- 12613090"
     },
     {
@@ -1381,7 +1610,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 109179 - Regression tasks"
     },
     {
@@ -1402,7 +1631,7 @@
       "testCycleId": 567997,
       "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
       "paymentInvoiceId": 1224782,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "7333948"
     },
     {
@@ -1423,7 +1652,7 @@
       "testCycleId": 567997,
       "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
       "paymentInvoiceId": 1224782,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage"
     },
     {
@@ -1444,7 +1673,7 @@
       "testCycleId": 567404,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
       "paymentInvoiceId": 1224810,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12581927,12581918,12581926,12581917,12581925,12581916,12581924,12581915,12581923,12581914,12581922,12581913,12581912,12581921,12581920,12581911,12581910,12581909,12581919,12581908"
     },
     {
@@ -1465,7 +1694,7 @@
       "testCycleId": 567403,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 11/27/2026",
       "paymentInvoiceId": 1225633,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12582049"
     },
     {
@@ -1486,7 +1715,7 @@
       "testCycleId": 567402,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/27/2026 ",
       "paymentInvoiceId": 1222309,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12581997/12582019"
     },
     {
@@ -1507,7 +1736,7 @@
       "testCycleId": 568033,
       "testCycleName": "Muse - In-Market Testing for Austria - T301716239",
       "paymentInvoiceId": 1225482,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage with monitor support via chat (12615132, 12615405, 12615261, 12615263, 12614418, 12614505, 12616688)"
     },
     {
@@ -1528,7 +1757,7 @@
       "testCycleId": 567403,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 11/27/2026",
       "paymentInvoiceId": 1225633,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Issue triage 7333508"
     },
     {
@@ -1549,7 +1778,7 @@
       "testCycleId": 568033,
       "testCycleName": "Muse - In-Market Testing for Austria - T301716239",
       "paymentInvoiceId": 1225482,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "7333508"
     },
     {
@@ -1570,7 +1799,7 @@
       "testCycleId": 567404,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
       "paymentInvoiceId": 1224810,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Triage issue 7326444 with reproduce."
     },
     {
@@ -1590,7 +1819,7 @@
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
       "paymentInvoiceId": 1222413,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "TS Onboarding Monthly Meeting"
     },
     {
@@ -1611,7 +1840,7 @@
       "testCycleId": 567404,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
       "paymentInvoiceId": 1224810,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Triage"
     },
     {
@@ -1632,7 +1861,7 @@
       "testCycleId": 567997,
       "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
       "paymentInvoiceId": 1224782,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Triage"
     },
     {
@@ -1653,7 +1882,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1221966,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12615190 / 12603465 / 12615093 / 12599864 / 12603481"
     },
     {
@@ -1674,7 +1903,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12592578/12585110/12566757"
     },
     {
@@ -1695,7 +1924,7 @@
       "testCycleId": 567997,
       "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
       "paymentInvoiceId": 1224782,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "18 Testcase Triage"
     },
     {
@@ -1716,7 +1945,7 @@
       "testCycleId": 568223,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 12/04/2026",
       "paymentInvoiceId": 1224811,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "triaged issue for Android with reproduce all and reproduce all platform for Post Editor."
     },
     {
@@ -1737,7 +1966,7 @@
       "testCycleId": 567997,
       "testCycleName": "Harvey AI - Feature (Main) - Contract Repository - 12/04/26",
       "paymentInvoiceId": 1224782,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "4 Issue Triage"
     },
     {
@@ -1758,7 +1987,7 @@
       "testCycleId": 565503,
       "testCycleName": "Muse - In-Market Testing for ES (Spain) - T297669463",
       "paymentInvoiceId": 1222958,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12613059 / 12611127 / 12602299 / 12602289 / 12602290 / 12602280 / 12596535 / 12601711 Testcase triage with monitor support"
     },
     {
@@ -1779,7 +2008,7 @@
       "testCycleId": 567634,
       "testCycleName": "Patreon (iOS) - Teammates Acting as Creator Functional Testing 11/30/2026",
       "paymentInvoiceId": 1223236,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "11 New Issue triage with discussion with team."
     },
     {
@@ -1800,7 +2029,7 @@
       "testCycleId": 567404,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
       "paymentInvoiceId": 1224810,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "16 Testcase Triage"
     },
     {
@@ -1821,7 +2050,7 @@
       "testCycleId": 567729,
       "testCycleName": "Authors First - BFVs and Select Testing - December 1, 2026",
       "paymentInvoiceId": 1224076,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase triage"
     },
     {
@@ -1841,7 +2070,7 @@
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
       "paymentInvoiceId": 1224813,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "2 Draft cycles reviewing with testcase checking/Slot checking"
     },
     {
@@ -1862,7 +2091,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Monitoring with 4 testcase triage"
     },
     {
@@ -1883,7 +2112,7 @@
       "testCycleId": 567429,
       "testCycleName": "Expensify OldDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1223841,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "OldDot - 712454 Regression Task"
     },
     {
@@ -1904,7 +2133,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 108719 - Regression tasks"
     },
     {
@@ -1925,7 +2154,7 @@
       "testCycleId": 567729,
       "testCycleName": "Authors First - BFVs and Select Testing - December 1, 2026",
       "paymentInvoiceId": 1224076,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Monitoring testcycle with testcase triage"
     },
     {
@@ -1946,7 +2175,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Monitoring with chat support and testcase triage"
     },
     {
@@ -1966,7 +2195,7 @@
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
       "paymentInvoiceId": 1222215,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Contract Repositories Reviewing (https://docs.google.com/spreadsheets/d/1HPfZ0SA8DjFHFgzUcZ8JJ0lsQROG2FLgdiZNUJvLL3I/edit?gid=772597147#gid=772597147)"
     },
     {
@@ -1987,7 +2216,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1221966,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12599987 / 12596290 / 12560732 / 12599855 / 12576038 / 12603750 / 12603409"
     },
     {
@@ -2008,7 +2237,7 @@
       "testCycleId": 566836,
       "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
       "paymentInvoiceId": 1222414,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Make an update to the tester's results, some fields in the 'Categories' column have been left blank."
     },
     {
@@ -2029,7 +2258,7 @@
       "testCycleId": 567634,
       "testCycleName": "Patreon (iOS) - Teammates Acting as Creator Functional Testing 11/30/2026",
       "paymentInvoiceId": 1223236,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "7 Issue Triage with try reproduce and discussion"
     },
     {
@@ -2049,7 +2278,7 @@
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
       "paymentInvoiceId": 1222415,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft testcycle reviewing"
     },
     {
@@ -2069,7 +2298,7 @@
       "taskCategory": "Internal Team Communications",
       "testCycleId": null,
       "paymentInvoiceId": 1222413,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testing Services Team feedback survey,"
     },
     {
@@ -2090,7 +2319,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12566707"
     },
     {
@@ -2111,7 +2340,7 @@
       "testCycleId": 565503,
       "testCycleName": "Muse - In-Market Testing for ES (Spain) - T297669463",
       "paymentInvoiceId": 1222958,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Support tester via chat"
     },
     {
@@ -2132,7 +2361,7 @@
       "testCycleId": 565503,
       "testCycleName": "Muse - In-Market Testing for ES (Spain) - T297669463",
       "paymentInvoiceId": 1222958,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12596504 / 12596408 / 12596514 / 12596517 / 12596515"
     },
     {
@@ -2153,7 +2382,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 108719 - Regression tasks"
     },
     {
@@ -2174,7 +2403,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 108719 - PR tasks"
     },
     {
@@ -2194,7 +2423,7 @@
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
       "paymentInvoiceId": 1222215,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Watch the Weekly FN Sync video and the CI Tab tutorial video, then perform some test moves."
     },
     {
@@ -2215,7 +2444,7 @@
       "testCycleId": 567430,
       "testCycleName": "Expensify NewDot - PR & Regression - 12/2026",
       "paymentInvoiceId": 1222131,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "NewDot - 108563 - Regression tasks"
     },
     {
@@ -2235,7 +2464,7 @@
       "taskCategory": "Maintenance",
       "testCycleId": null,
       "paymentInvoiceId": 1222129,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Reflect Maintance TC ~ Almost mailosaur supsended account."
     },
     {
@@ -2256,7 +2485,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12566757 / 12550297 / 12549966 / 12542314"
     },
     {
@@ -2277,7 +2506,7 @@
       "testCycleId": 567402,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/27/2026 ",
       "paymentInvoiceId": 1222309,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "25 Testcase Triage (12582024, 12582030, 12581999, 12582011, 12582028, 12582005, 12582004, 12582002, 12582001, 12582000, 12581998, 12582006, 12582031, 12582032, 12582033, 12582034, 12582035, 12582007, 12582008, 12581991, 12581992, 12581993, 12581994, 12581995, 12581996)"
     },
     {
@@ -2298,7 +2527,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1221920,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12576835"
     },
     {
@@ -2319,7 +2548,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1221966,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12576038"
     },
     {
@@ -2340,7 +2569,7 @@
       "testCycleId": 566836,
       "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
       "paymentInvoiceId": 1222414,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "URGENT Review and update the tester's peer reviews in accordance with the standards—ensure that any missing values ​​in the \"Issue Categories\" column are selected from the dropdown menu (do not enter these in the \"General Comments\" section)."
     },
     {
@@ -2361,7 +2590,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1220859,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "ND PR 108387"
     },
     {
@@ -2382,7 +2611,7 @@
       "testCycleId": 564422,
       "testCycleName": "Expensify NewDot - PR & Regression - 11/2026",
       "paymentInvoiceId": 1220859,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "ND Regression 108387"
     },
     {
@@ -2403,7 +2632,7 @@
       "testCycleId": 567402,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 11/27/2026 ",
       "paymentInvoiceId": 1221145,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "16 Testcase triage with discussion."
     },
     {
@@ -2424,7 +2653,7 @@
       "testCycleId": 566747,
       "testCycleName": "Harvey AI - Feature (Main) Outlook Add-in Calendar Support - 11/22/26",
       "paymentInvoiceId": 1221018,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Testcase Triage"
     },
     {
@@ -2445,7 +2674,7 @@
       "testCycleId": 566836,
       "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
       "paymentInvoiceId": 1220337,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "IR Testcase retriage and fixing for testers."
     },
     {
@@ -2466,7 +2695,7 @@
       "testCycleId": 567634,
       "testCycleName": "Patreon (iOS) - Teammates Acting as Creator Functional Testing 11/30/2026",
       "paymentInvoiceId": 1221144,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Draft cycle reviewing, slot, testcase checking, credential checking"
     },
     {
@@ -2487,7 +2716,7 @@
       "testCycleId": 565521,
       "testCycleName": "Muse - In-Market Testing for Switzerland (CH)- T297671749",
       "paymentInvoiceId": 1219728,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12565419 / 12566778 / 12566757 / 12569768"
     },
     {
@@ -2508,7 +2737,7 @@
       "testCycleId": 566856,
       "testCycleName": "Authors First - BFVs and Select Testing - November 24, 2026",
       "paymentInvoiceId": 1220339,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "BFV Testcase triage"
     },
     {
@@ -2529,7 +2758,7 @@
       "testCycleId": 566836,
       "testCycleName": "FinServ - Reviewers (Citi Bank - AI Digital Assistant) - 11/23/2026",
       "paymentInvoiceId": 1220337,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "Peer Review, IR Testcase triage (Tester 1, Tester 2, Tester 6)"
     },
     {
@@ -2550,7 +2779,7 @@
       "testCycleId": 567403,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 11/27/2026",
       "paymentInvoiceId": 1220132,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "5 Issue triage with reproduce"
     },
     {
@@ -2571,7 +2800,7 @@
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
       "paymentInvoiceId": 1219744,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "12588031 / 12588055 / 12588122"
     },
     {
@@ -2592,7 +2821,7 @@
       "testCycleId": 567404,
       "testCycleName": "Patreon (Web) - Regression & Exploratory - 11/27/2026 ",
       "paymentInvoiceId": 1220129,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "7 Issue triage with reproduce."
     },
     {
@@ -2612,7 +2841,7 @@
       "taskCategory": "Test Case Creation - Web",
       "testCycleId": null,
       "paymentInvoiceId": 1219929,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "TC-3590 (22min), TC-3594 (21min), TC-3587 (24min), TC-3239 (22min), TC-3238 (31min), TC-3240 (33min)"
     },
     {
@@ -2717,7 +2946,7 @@
       "testCycleId": 566856,
       "testCycleName": "Authors First - BFVs and Select Testing - November 24, 2026",
       "paymentInvoiceId": 1220339,
-      "paymentInvoiceStatus": "Pending",
+      "paymentInvoiceStatus": "Approved",
       "description": "7323938 / 7323588"
     },
     {
@@ -11381,7 +11610,6 @@
       "taskCategory": "Test Case Triage",
       "testCycleId": 558226,
       "testCycleName": "Tech9 Infinite Minds - Regression Test Cases - iOS & Android - 09/03/2026",
-      "paymentInvoiceId": null,
       "description": "Monitoring testcycle and traige testcase"
     },
     {
@@ -12344,7 +12572,6 @@
       "companyName": "Tech9",
       "taskCategory": "Active Cycle Management",
       "testCycleId": null,
-      "paymentInvoiceId": null,
       "description": "Testcase Sheet Update & Testcase Triage"
     },
     {
@@ -14472,7 +14699,6 @@
       "taskCategory": "NewDot - Regression",
       "testCycleId": 550926,
       "testCycleName": "Expensify NewDot - PR & Regression - 7/2026",
-      "paymentInvoiceId": null,
       "description": "97375 - 07/30 - API CALLS ~ Web  CONVERSATION VIEWER & HISTORY ~ iPad  OLDDOT TRANSITION & BACKWARD COMPATIBILITY ~ iOS"
     },
     {
@@ -20161,7 +20387,6 @@
       "taskCategory": "Test Case Triage",
       "testCycleId": 544739,
       "testCycleName": "Harvey AI - Regression - Harvey for Word - FN Cycle - 05/04/2026",
-      "paymentInvoiceId": null,
       "description": "Testcycle 544739 TC Triage - Details in Comments"
     },
     {
@@ -23025,7 +23250,6 @@
       "companyName": "Expensify",
       "taskCategory": "Customer Communication and Support",
       "testCycleId": null,
-      "paymentInvoiceId": null,
       "description": "Reproduce 7089703"
     },
     {
@@ -25605,7 +25829,6 @@
       "taskCategory": "OldDot - Regression",
       "testCycleId": 524298,
       "testCycleName": "Expensify OldDot - PR & Regression - 11/2025",
-      "paymentInvoiceId": null,
       "description": "566057 Old Dot - LOGIN"
     },
     {
@@ -29825,7 +30048,6 @@
       "taskCategory": "NewDot - Regression",
       "testCycleId": 487710,
       "testCycleName": "Expensify NewDot - PR & Regression - 01/2025",
-      "paymentInvoiceId": null,
       "description": "55208 MESSAGE ACTION MENU AND MARKDOWN Desktop  MESSAGE ACTION MENU AND MARKDOWN iOS  LEFT HAND NAVIGATION (LHN) Desktop  SEARCH & CHAT SWITCHER iOS  SETTINGS ACROSS MUTLIPLE DEVICES iOS  CONTROL WORKSPACE Desktop "
     },
     {
