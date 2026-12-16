@@ -1,14 +1,33 @@
 {
-  "lastUpdated": "2026-12-15T02:23:38.875891Z",
-  "count": 1767,
+  "lastUpdated": "2026-12-16T03:20:08.851309+00:00",
+  "count": 1768,
   "entries": [
+    {
+      "id": 4156519,
+      "workDate": 1797292800000,
+      "createDate": 1797310803000,
+      "timeInMinutes": 108,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 27225,
+      "projectId": 5123,
+      "projectName": "Harvey.ai - Functional Testing",
+      "productId": 37556,
+      "productName": "Harvey.ai - Outlook Add-in",
+      "companyId": 13690,
+      "companyName": "Harvey.ai",
+      "taskCategory": "Bug/Issue Triage",
+      "testCycleId": 568572,
+      "testCycleName": "Harvey AI - Regression (Main) - Outlook Classic (Windows) - 12/10/2026",
+      "description": "Issue triage"
+    },
     {
       "id": 4156224,
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 96,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -19,6 +38,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207441] (PATCH-11353) Patching: Scheduling (Missed Run) - Update Windows Software Device time 2"
     },
     {
@@ -26,8 +47,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 72,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -38,6 +59,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207441] (PATCH-11353) Patching: Scheduling (Missed Run) - Scan Windows Software System Time 1"
     },
     {
@@ -45,8 +68,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 29,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -57,6 +80,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Disabled Software Patch Apply 4"
     },
     {
@@ -64,8 +89,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 33,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -76,6 +101,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Enabled Software Patch Apply 3"
     },
     {
@@ -83,8 +110,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 36,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -95,6 +122,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Disabled Software Patch Scan 2"
     },
     {
@@ -102,8 +131,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 32,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -114,6 +143,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207441] (PATCH-9461) Verify Native Script Automation Triggered by Conditions - Windows Software patching Enabled Software Patch Scan 1"
     },
     {
@@ -121,8 +152,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 38,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -133,6 +164,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207441] (PATCH-11270) Software Patching: Scan Scheduling (Apply Immediately) - Windows Latest version Desktop Windows Desktop and Laptop 2"
     },
     {
@@ -140,8 +173,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 36,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -152,6 +185,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207440] (PATCH-10158) Patching: Job Activity Validation (Actual Test) - OS Apply Device Dashboard -> Play Button -> Latest Mac 2"
     },
     {
@@ -159,8 +194,8 @@
       "workDate": 1797206400000,
       "createDate": 1797301237000,
       "timeInMinutes": 38,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26505,
       "projectId": 4472,
       "projectName": "NinjaOne",
@@ -171,6 +206,8 @@
       "taskCategory": "DT Test Case Execution",
       "testCycleId": 568651,
       "testCycleName": "[NinjaOne] - Patching - Regression - 17.0",
+      "paymentInvoiceId": 1229606,
+      "paymentInvoiceStatus": "Pending",
       "description": "[APPQA-207440] (PATCH-10158) Patching: Job Activity Validation (Actual Test) - OS Scan Device Dashboard -> Play Button -> Latest Mac 1"
     },
     {
@@ -178,8 +215,8 @@
       "workDate": 1797206400000,
       "createDate": 1797274828000,
       "timeInMinutes": 136,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 27432,
       "projectId": 1858,
       "projectName": "Patreon",
@@ -190,6 +227,8 @@
       "taskCategory": "Bug/Issue Triage",
       "testCycleId": 568847,
       "testCycleName": "Patreon (iOS) - Regression & Exploratory 12/11/2026",
+      "paymentInvoiceId": 1228716,
+      "paymentInvoiceStatus": "Pending",
       "description": "Issue Triage"
     },
     {
@@ -197,8 +236,8 @@
       "workDate": 1797206400000,
       "createDate": 1797274790000,
       "timeInMinutes": 48,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 27574,
       "projectId": 6018,
       "projectName": "Author's First",
@@ -209,6 +248,8 @@
       "taskCategory": "Bug/Issue Triage",
       "testCycleId": 568893,
       "testCycleName": "Authors First - Production Testing & Purchases - December 11-14, 2026",
+      "paymentInvoiceId": 1229471,
+      "paymentInvoiceStatus": "Pending",
       "description": "Issue Triage"
     },
     {
@@ -216,8 +257,8 @@
       "workDate": 1797206400000,
       "createDate": 1797274755000,
       "timeInMinutes": 93,
-      "statusId": 1,
-      "status": "Pending",
+      "statusId": 3,
+      "status": "Invoiced",
       "purchaseOrderId": 26648,
       "projectId": 7,
       "projectName": "Meta - International Testing - Active PI/FN",
@@ -228,6 +269,8 @@
       "taskCategory": "Test Case Triage",
       "testCycleId": 565455,
       "testCycleName": "Muse - In-Market Testing for Italy - T297669320",
+      "paymentInvoiceId": 1228712,
+      "paymentInvoiceStatus": "Pending",
       "description": "6 Testcase Triage"
     },
     {
