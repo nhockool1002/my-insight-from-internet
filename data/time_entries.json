@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T10:11:36.325857+00:00",
-  "count": 1823,
+  "lastUpdated": "2026-12-23T15:28:43.140148Z",
+  "count": 1825,
   "entries": [
     {
       "id": 4173270,
@@ -119,6 +119,44 @@
       "testCycleId": 569598,
       "testCycleName": "Patreon (Android) - Regression & Exploratory 12/18/2026 ",
       "description": "42 Testcase Triage (12664001,12664002,12664008,12664009,12664010,12664013,12664014,12664015,12664016,12664018,12664020,12664023,12664024,12664025,12664026,12664027,12664028,12664029,12664031,12664033,12664035,12664036,12664038,12664039,12664041,12664043,12664044,12664045,12664046,12664047,12664048,12664049,12664050,12664859,12664860,12664861,12664862,12664863,12664864,12664865,12664866,12664867)"
+    },
+    {
+      "id": 4173679,
+      "workDate": 1797984000000,
+      "createDate": 1798024795000,
+      "timeInMinutes": 21,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26505,
+      "projectId": 4472,
+      "projectName": "NinjaOne",
+      "productId": 36737,
+      "productName": "NinjaOne - Mainline",
+      "companyId": 13634,
+      "companyName": "NinjaOne",
+      "taskCategory": "DT Bug Reporting",
+      "testCycleId": 569684,
+      "testCycleName": "[NinjaOne] - Mainline - Regression - 17.0",
+      "description": "[AXE-22693_1] - Reporting - Aggregate columns are missing in the Automations dataset report / Discussion and report / https://applause-ts.slack.com/archives/C09HZQE7BFD/p1798024023274599?thread_ts=1797995994.296359&cid=C09HZQE7BFD"
+    },
+    {
+      "id": 4173640,
+      "workDate": 1797984000000,
+      "createDate": 1798020966000,
+      "timeInMinutes": 41,
+      "statusId": 1,
+      "status": "Pending",
+      "purchaseOrderId": 26648,
+      "projectId": 7,
+      "projectName": "Meta - International Testing - Active PI/FN",
+      "productId": 15936,
+      "productName": "LI-Market-Research",
+      "companyId": 9779,
+      "companyName": "Global Research",
+      "taskCategory": "Bug/Issue Triage",
+      "testCycleId": 568045,
+      "testCycleName": "Muse - In-Market Testing for Hungary - T301716323",
+      "description": "#7344580, #7344177, #7344612, #7344991"
     },
     {
       "id": 4173325,
